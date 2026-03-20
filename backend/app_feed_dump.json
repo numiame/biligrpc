@@ -1,0 +1,2102 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "config": {
+      "column": 2,
+      "autoplay_card": 11,
+      "feed_clean_abtest": 0,
+      "home_transfer_test": 0,
+      "auto_refresh_time": 1200,
+      "show_inline_danmaku": 1,
+      "toast": {
+        "has_toast": true,
+        "toast_message": "发现9条新内容"
+      },
+      "single_autoplay_flag": 1,
+      "is_back_to_homepage": true,
+      "enable_rcmd_guide": true,
+      "inline_sound": 2,
+      "auto_refresh_time_by_appear": 1800,
+      "auto_refresh_time_by_active": 1800,
+      "trigger_loadmore_left_line_num": -1,
+      "history_cache_size": 10,
+      "visible_area": 80,
+      "card_density_exp": 1,
+      "small_cover_wh_ratio": 1.333333,
+      "space_enlarge_exp": 1,
+      "close_small_window": 1,
+      "exposure_duration_start_ratio": 0.800000011920929,
+      "exposure_duration_end_ratio": 0.800000011920929,
+      "exposure_duration_min_ms": 1,
+      "rcmd_label_mng_entrance": 1
+    },
+    "interest_choose": null,
+    "items": [
+      {
+        "card_type": "cm_double_v9",
+        "card_goto": "ad_inline_av",
+        "goto": "av",
+        "param": "116023256748111",
+        "cover": "http://i2.hdslb.com/bfs/archive/8fba68c909e3da413744a37831ef41b571aaac14.jpg",
+        "title": "我不是主角谁是？",
+        "uri": "bilibili://video/116023256748111?cid=35863989168&player_height=2160&player_preload=%7B%22expire_time%22%3A1770831483%2C%22cid%22%3A35863989168%2C%22quality%22%3A16%2C%22file_info%22%3A%7B%2216%22%3A%7B%22infos%22%3A%5B%7B%22filesize%22%3A7523256%2C%22timelength%22%3A183616%7D%5D%7D%7D%2C%22video_codecid%22%3A7%2C%22video_project%22%3Atrue%2C%22url%22%3A%22http%3A%2F%2F14.17.92.12%2Fupgcxcode%2F68%2F91%2F35863989168%2F35863989168-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026mid%3D7965443%5Cu0026gen%3Dplayurlv3%5Cu0026nbs%3D1%5Cu0026uipk%3D5%5Cu0026os%3Dbcache%5Cu0026og%3Dali%5Cu0026platform%3Dandroid%5Cu0026deadline%3D1770835083%5Cu0026oi%3D1700234817%5Cu0026trid%3D0000a133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026upsig%3D115b9859a3245629f9302d1c13d4074e%5Cu0026uparams%3De%2Cmid%2Cgen%2Cnbs%2Cuipk%2Cos%2Cog%2Cplatform%2Cdeadline%2Coi%2Ctrid%5Cu0026cdnid%3D61311%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D328885%5Cu0026lrs%3D95%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026orderid%3D0%2C3%22%2C%22accept_formats%22%3A%5B%7B%22quality%22%3A64%2C%22format%22%3A%22mp4720%22%2C%22description%22%3A%22%E9%AB%98%E6%B8%85%20720P%22%2C%22new_description%22%3A%22720P%20%E5%87%86%E9%AB%98%E6%B8%85%22%2C%22display_desc%22%3A%22720P%22%2C%22need_login%22%3Atrue%7D%2C%7B%22quality%22%3A16%2C%22format%22%3A%22mp4%22%2C%22description%22%3A%22%E6%B5%81%E7%95%85%20360P%22%2C%22new_description%22%3A%22360P%20%E6%B5%81%E7%95%85%22%2C%22display_desc%22%3A%22360P%22%7D%5D%2C%22backup_url%22%3A%5B%22http%3A%2F%2Fupos-sz-mirror04t.bilivideo.com%2Fupgcxcode%2F68%2F91%2F35863989168%2F35863989168-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026platform%3Dandroid%5Cu0026oi%3D1700234817%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026mid%3D7965443%5Cu0026nbs%3D1%5Cu0026og%3Dali%5Cu0026uipk%3D5%5Cu0026deadline%3D1770835083%5Cu0026gen%3Dplayurlv3%5Cu0026os%3D04tbv%5Cu0026upsig%3D5eed1abf912099dbfff8c4a0bce15bed%5Cu0026uparams%3De%2Cplatform%2Coi%2Ctrid%2Cmid%2Cnbs%2Cog%2Cuipk%2Cdeadline%2Cgen%2Cos%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D328885%5Cu0026f%3DU_0_0%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026orderid%3D1%2C3%22%2C%22http%3A%2F%2Fupos-sz-mirror04t.bilivideo.com%2Fupgcxcode%2F68%2F91%2F35863989168%2F35863989168-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026os%3D04tbv%5Cu0026og%3Dali%5Cu0026uipk%3D5%5Cu0026deadline%3D1770835083%5Cu0026oi%3D1700234817%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026gen%3Dplayurlv3%5Cu0026nbs%3D1%5Cu0026platform%3Dandroid%5Cu0026mid%3D7965443%5Cu0026upsig%3D9b1c8433d35f30e1def9b1c4333cab5e%5Cu0026uparams%3De%2Cos%2Cog%2Cuipk%2Cdeadline%2Coi%2Ctrid%2Cgen%2Cnbs%2Cplatform%2Cmid%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D328885%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026orderid%3D2%2C3%22%5D%2C%22union_player%22%3A%7B%22biz_type%22%3A1%2C%22dimension%22%3A%7B%22width%22%3A3840%2C%22height%22%3A2160%7D%2C%22aid%22%3A116023256748111%7D%2C%22extra_info%22%3A%7B%7D%7D&player_rotate=0&player_width=3840&trackid=all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "three_point": {
+          "dislike_reasons": [
+            {
+              "id": 4,
+              "name": "UP主:阿维塔",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 12,
+              "name": "此类内容过多",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 13,
+              "name": "推荐过",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 1,
+              "name": "这个内容",
+              "toast": "将减少相似内容推荐"
+            }
+          ],
+          "feedbacks": [
+            {
+              "id": 1,
+              "name": "恐怖血腥",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 2,
+              "name": "色情低俗",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 3,
+              "name": "封面恶心",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 4,
+              "name": "标题党/封面党",
+              "toast": "将优化首页此类内容"
+            }
+          ],
+          "watch_later": 1
+        },
+        "args": {
+          "up_id": 1150915963,
+          "up_name": "阿维塔",
+          "aid": 116023256748111
+        },
+        "player_args": {
+          "aid": 116023256748111,
+          "cid": 35863989168,
+          "type": "av",
+          "duration": 184,
+          "report_history": 1,
+          "report_required_play_duration": 10,
+          "report_required_time": 10
+        },
+        "up_args": {
+          "up_id": 1150915963,
+          "up_name": "阿维塔",
+          "up_face": "https://i1.hdslb.com/bfs/face/1fe18f95fc72c4c6d34cba54b8839d376cd6d753.jpg"
+        },
+        "idx": 1770827892,
+        "ad_info": {
+          "creative_id": 1124381836028837888,
+          "creative_type": 1,
+          "card_type": 74,
+          "creative_content": {
+            "title": "我不是主角谁是？",
+            "video_id": 116023256748111,
+            "image_url": "https://i2.hdslb.com/bfs/archive/8fba68c909e3da413744a37831ef41b571aaac14.jpg",
+            "url": "bilibili://video/116023256748111?from_spmid=ad.tianma.tm-recommendation-card.0&trackid=all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+            "click_url": "https://1252500002-1.m.ctrmi.cn/t/ad2?eid=1252500002&sdr=clt&ac=1&adid=__ANDROIDID__&mac=__MAC__&osv=__OSVS__&ts=__TS__&oaid=__OAIDMD5__&rqid=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3WgHStC86QTLgkX5P83ezgnNtJC80xLiw7kJ4P6aghP7la_wyaslTyqXJtrNQ0u6qhgBA9gflp8Kb2Oa_aaSZHo7CsUZAkXoJQo9Il3jHeMJg&ip=101.87.134.65&idfa=__IDFAMD5__&mac1=__MAC1__&imei=__IMEI__&caid=__CAID__&caid1=__CAID1__&os=0&ua=__UA__&rd=",
+            "show_url": "https://1252500002-0.m.ctrmi.cn/t/ad2?eid=1252500002&sdr=clt&ac=0&adid=__ANDROIDID__&mac=__MAC__&osv=__OSVS__&ts=__TS__&oaid=__OAIDMD5__&rqid=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3WgHStC86QTLgkX5P83ezgnNtJC80xLiw7kJ4P6aghP7la_wyaslTyqXJtrNQ0u6qhgBA9gflp8Kb2Oa_aaSZHo7CsUZAkXoJQo9Il3jHeMJg&ip=101.87.134.65&idfa=__IDFAMD5__&mac1=__MAC1__&imei=__IMEI__&caid=__CAID__&caid1=__CAID1__&os=0&ua=__UA__"
+          },
+          "ad_cb": "CAAQgKC/w93Voc0PGICAmsOp6qbNDyDYNigBMB046g5CHzE3NzA4Mjc4ODM0OThxMTcyYTI0YTc1YTk2cTkwMzBI6sfE7MQzUgbkuIrmtbdaBuS4iua1t2IG5Lit5Zu9aGRwAXiAgICAsDKAAUmIAdj4BJIBDTEwMS44Ny4xMzQuNjWgAdg2qAE8sgEgbjAl7qiKmP0rtFGnrmhQcE3d85/ul24c+nzjQjeYAOq6AYsBYmlsaWJpbGk6Ly92aWRlby8xMTYwMjMyNTY3NDgxMTE/ZnJvbV9zcG1pZD1hZC50aWFubWEudG0tcmVjb21tZW5kYXRpb24tY2FyZC4wJnRyYWNraWQ9YWxsXzAucm91dGVyLXBlZ2FzdXMtMjQ3OTEyNC16cWQ0ai4xNzcwODI3ODgzNDczLjY0N8IBANIBANgBkwPwAQCAAgqIAgC4AgDAAgDIApBO6gIBN/ACoeYp+AIAiAMBkgMAqAMAsAMAuAMAyAMG0gPwAXsiMSI6IjExMjQzODE4MzYwMjg4Mzc4ODgiLCIyIjoiMjkiLCIzIjoiMTU0NCIsIjQiOiI2MyIsIjUiOiIxMDciLCI2IjoiMTU0NF8wIiwiNyI6IjExNjAyMzI1Njc0ODExMSIsIjgiOiIxMTUwOTE1OTYzIiwiMTEiOiIyMDA1IiwiMTIiOiIxODk4IiwiMTMiOiI1NTk2MjAiLCIxNCI6IjcxIiwiMTUiOiI5NCIsIjE2IjoiNTU5NjIwXzAiLCIxOSI6IjgwOTg0IiwiMjAiOiIzNTEzMyIsIjI1IjoiNjIxIiwiMjYiOiI2MjYifegDAvADAfoDBW90aGVyggQJbnVsbDpudWxsiATYNpAEAKAEAKoEBAgAEATABADQBADiBMkCNTYueyJwc0lkIjoxMDg4MzcsInYyIjoiQk9RTTYya180VkdTckEtcHBwM0RfanVwb2k5X3YtcmhVNTFjdW5SUUZDdG9zdHpoOUdzeFpWZVZRMFFyUWp6R0dYUTBiM1hpRDRfbXNpbXQwRmhNaVVfWU85QnRHaEplbnVCYUFlNXpUUldOY2FncUQwWmNlbTN4NXdFNE5FOER2dUtXSVZVWUlCdHdHQWRscXBZdzU3SmEzVVNkdU1FMEJacF8ifTs2My57InBzSWQiOjEwODgyNywidjIiOiJHT0EifTs2NS57InBzSWQiOjEwODgwNCwidjIiOiJBS3h0cU1kSWJUV1BjdlU2UEZpdWNxMlRTVlVvRlZLR29iWHpIeG80VExMVi14aEIifTs3MC57InBzSWQiOjEwODgxMywidjIiOiJIZXlWcTBnIn3oBADwBAD6BIsBeyJwcHQiOjEwLCJmcm9tVHJhY2tpZCI6ImFsbF8wLnJvdXRlci1wZWdhc3VzLTI0NzkxMjQtenFkNGouMTc3MDgyNzg4MzQ3My42NDciLCJub193aW5fc2hvd19jb3N0Ijo0OTg2LjQwODY5MTQwNjI1LCJub193aW5faXNfaW5uZXIiOmZhbHNlfYAFApgFgIAImAUB4AUB",
+          "resource": 1897,
+          "source": 1898,
+          "request_id": "1770827883498q172a24a75a96q9030",
+          "is_ad": true,
+          "index": 1,
+          "is_ad_loc": true,
+          "card_index": 1,
+          "client_ip": "101.87.134.65",
+          "extra": {
+            "abtest": "{\"download_whitelist_duration\":10,\"gaoneng_abtest\":\"\",\"download_whitelist_mode\":2}",
+            "act_img": "",
+            "ad_content_type": 1,
+            "app_exp_params": "{\"story_live_enterprise_show_delay\":0,\"video_upper_cover_size\":0,\"story_live_goods_card_style\":{\"first_type\":1,\"second_type\":2,\"delay_time\":3000}}",
+            "appstore_priority": 0,
+            "appstore_url": "",
+            "bg_img": "",
+            "card": {
+              "ad_tag": "",
+              "ad_tag_style": {
+                "bg_border_color": "",
+                "bg_color": "",
+                "bg_color_night": "",
+                "border_color": "",
+                "border_color_night": "",
+                "img_height": 48,
+                "img_url": "https://i0.hdslb.com/bfs/sycp/mng/202507/3b9a0dc66110f3660e13475d3d4ce6c8.png",
+                "img_width": 48,
+                "text": "",
+                "text_color": "",
+                "text_color_night": "",
+                "type": 4
+              },
+              "adver_account_id": 0,
+              "adver_mid": 1150915963,
+              "anim_in_enable": 0,
+              "callup_url": "",
+              "card_style": 0,
+              "card_type": 74,
+              "closed_loop_item": 0,
+              "comment_use_game_page": 0,
+              "covers": [
+                {
+                  "gif_tag_show": false,
+                  "gif_url": "",
+                  "image_height": 540,
+                  "image_width": 960,
+                  "loop": 0,
+                  "url": "https://i2.hdslb.com/bfs/archive/8fba68c909e3da413744a37831ef41b571aaac14.jpg"
+                }
+              ],
+              "desc": "",
+              "desc_type": 0,
+              "download_area": 0,
+              "duration": "",
+              "dynamic_text": "我不是主角谁是？",
+              "easter_egg_params": {
+                "egg_lottie_dur_time": 0,
+                "egg_twist_angle": 0.0,
+                "egg_twist_speed": 0.0,
+                "egg_type": 0
+              },
+              "enable_tag_move_up": 0,
+              "extra_desc": "",
+              "extreme_team_icon": "",
+              "extreme_team_status": false,
+              "feedback_panel": {
+                "close_rec_tips": "操作成功",
+                "feedback_panel_detail": [
+                  {
+                    "icon_url": "https://i0.hdslb.com/bfs/sycp/mng/201907/a53df8f189bb12666a39d10ad1babcf5.png",
+                    "jump_type": 1,
+                    "jump_url": "",
+                    "module_id": 1,
+                    "secondary_panel": [
+                      {
+                        "reason_id": 2,
+                        "text": "相似内容过多"
+                      },
+                      {
+                        "reason_id": 6,
+                        "text": "视频不感兴趣"
+                      },
+                      {
+                        "reason_id": 7,
+                        "text": "up主不感兴趣"
+                      },
+                      {
+                        "reason_id": 8,
+                        "text": "分区不感兴趣"
+                      }
+                    ],
+                    "sub_text": "（选择后将优化推广展示）",
+                    "text": "屏蔽推广"
+                  },
+                  {
+                    "icon_url": "https://i0.hdslb.com/bfs/sycp/mng/201907/2bc344ad3510da5cfdc7c7714abaeda4.png",
+                    "jump_type": 2,
+                    "jump_url": "https://cm.bilibili.com/ldad/light/popular-complain.html?creative_id=1124381836028837888&source_id=1898&complain_detail=eyJzdHJhdGVneV9pZCI6NiwiYWRfdHlwZSI6NzMsIm1hdGVyaWFsX3R5cGUiOjEsInRpdGxlX2lkIjowLCJpbWFnZV9pZCI6MCwiYXZpZCI6MTE2MDIzMjU2NzQ4MTExLCJleHBfbmFtZSI6IiIsImdyYWRlX2NvbmNyZXRlX2lkX21hcHBpbmciOiJ7XCIxXCI6XCIxMTI0MzgxODM2MDI4ODM3ODg4XCIsXCIyXCI6XCIyOVwiLFwiM1wiOlwiMTU0NFwiLFwiNFwiOlwiNjNcIixcIjVcIjpcIjEwN1wiLFwiNlwiOlwiMTU0NF8wXCIsXCI3XCI6XCIxMTYwMjMyNTY3NDgxMTFcIixcIjhcIjpcIjExNTA5MTU5NjNcIixcIjExXCI6XCIyMDA1XCIsXCIxMlwiOlwiMTg5OFwiLFwiMTNcIjpcIjU1OTYyMFwiLFwiMTRcIjpcIjcxXCIsXCIxNVwiOlwiOTRcIixcIjE2XCI6XCI1NTk2MjBfMFwiLFwiMTlcIjpcIjgwOTg0XCIsXCIyMFwiOlwiMzUxMzNcIixcIjI1XCI6XCI2MjFcIixcIjI2XCI6XCI2MjZcIn0iLCJ0cmFpbCI6IjU2LntcInBzSWRcIjoxMDg4MzcsXCJ2MlwiOlwiQk9RTTYya180VkdTckEtcHBwM0RfanVwb2k5X3YtcmhVNTFjdW5SUUZDdG9zdHpoOUdzeFpWZVZRMFFyUWp6R0dYUTBiM1hpRDRfbXNpbXQwRmhNaVVfWU85QnRHaEplbnVCYUFlNXpUUldOY2FncUQwWmNlbTN4NXdFNE5FOER2dUtXSVZVWUlCdHdHQWRscXBZdzU3SmEzVVNkdU1FMEJacF9cIn07NjMue1wicHNJZFwiOjEwODgyNyxcInYyXCI6XCJHT0FcIn07NjUue1wicHNJZFwiOjEwODgwNCxcInYyXCI6XCJBS3h0cU1kSWJUV1BjdlU2UEZpdWNxMlRTVlVvRlZLR29iWHpIeG80VExMVi14aEJcIn07NzAue1wicHNJZFwiOjEwODgxMyxcInYyXCI6XCJIZXlWcTBnXCJ9In0&request_id=1770827883498q172a24a75a96q9030",
+                    "module_id": 2,
+                    "sub_text": "",
+                    "text": "我要投诉"
+                  },
+                  {
+                    "icon_url": "https://i0.hdslb.com/bfs/sycp/mng/201907/82480c4ef205c9b715d6e2ea7f5c4041.png",
+                    "jump_type": 2,
+                    "jump_url": "https://cm.bilibili.com/ldad/light/popular-introduce.html",
+                    "module_id": 3,
+                    "sub_text": "",
+                    "text": "我为什么会看到此推广"
+                  }
+                ],
+                "open_rec_tips": "将减少展示此类推广",
+                "panel_type_text": "推广",
+                "toast": "将减少相似推广推荐"
+              },
+              "fold_time": 0,
+              "goods_cur_price": "",
+              "goods_item_id": 0,
+              "goods_ori_price": "",
+              "goods_panel_show": 0,
+              "goods_pannel_show": 0,
+              "grade_denominator": 0,
+              "grade_level": 0,
+              "imax_landing_page_v2": "",
+              "item_source": 0,
+              "jump_interaction_style": 0,
+              "jump_url": "bilibili://video/116023256748111?from_spmid=ad.tianma.tm-recommendation-card.0&trackid=all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+              "live_auto_play": false,
+              "live_booking_population_threshold": 100,
+              "live_card_show": false,
+              "live_card_type": 0,
+              "live_page_type": 0,
+              "live_room_area": "",
+              "live_room_popularity": 0,
+              "live_room_title": "",
+              "live_streamer_face": "",
+              "live_streamer_name": "",
+              "live_tag_show": false,
+              "long_desc": "",
+              "ori_mark_hidden": 0,
+              "original_style_level": 0,
+              "ott_jump_url": "",
+              "playpage_card_style": 0,
+              "price_desc": "",
+              "price_symbol": "",
+              "referral_pop_active_time": 0,
+              "referral_pop_time": 0,
+              "search_show_adbutton": 0,
+              "show_pop_window": 0,
+              "star_level": 0,
+              "story_interaction_style": 0,
+              "story_takeoff_interaction_style": 0,
+              "support_transition": false,
+              "title": "我不是主角谁是？",
+              "transition": "",
+              "under_player_interaction_style": 0,
+              "underframe_card_style": 0,
+              "underframe_icon_type": 0,
+              "universal_app": "",
+              "use_engine_author": false,
+              "use_multi_cover": false,
+              "video": {
+                "auto_play": true,
+                "auto_play_value": 2,
+                "avid": 116023256748111,
+                "biz_id": 0,
+                "btn_dyc_color": false,
+                "btn_dyc_time": 0,
+                "cid": 35863989168,
+                "cover": "http://i2.hdslb.com/bfs/archive/8fba68c909e3da413744a37831ef41b571aaac14.jpg",
+                "egg_end_time": 0,
+                "egg_start_time": 0,
+                "ep_id": 0,
+                "from": "",
+                "from_spmid": "tm.recommend.0.0",
+                "ip_dismiss_time": 0,
+                "ip_show_time": 0,
+                "orientation": 0,
+                "page": 0,
+                "press_trigger_time": 0,
+                "season_id": 0,
+                "url": ""
+              },
+              "yellow_cart_pannel_pullup": 0,
+              "yellow_cart_pannel_version": 0
+            },
+            "click_area": 0,
+            "click_urls": [
+              "https://1252500002-1.m.ctrmi.cn/t/ad2?eid=1252500002&sdr=clt&ac=1&adid=__ANDROIDID__&mac=__MAC__&osv=__OSVS__&ts=__TS__&oaid=__OAIDMD5__&rqid=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3WgHStC86QTLgkX5P83ezgnNtJC80xLiw7kJ4P6aghP7la_wyaslTyqXJtrNQ0u6qhgBA9gflp8Kb2Oa_aaSZHo7CsUZAkXoJQo9Il3jHeMJg&ip=101.87.134.65&idfa=__IDFAMD5__&mac1=__MAC1__&imei=__IMEI__&caid=__CAID__&caid1=__CAID1__&os=0&ua=__UA__&rd="
+            ],
+            "cm_from_track_id": "",
+            "comment_biz_type": 0,
+            "comment_toast_open": 0,
+            "download_url_type": 1,
+            "download_whitelist": [],
+            "enable_auto_callup": 0,
+            "enable_double_jump": false,
+            "enable_h5_alert": false,
+            "enable_h5_pre_load": 0,
+            "enable_openapk_dialog": false,
+            "enable_store_direct_launch": 0,
+            "feedback_panel_style": 0,
+            "from_track_id": "all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+            "h5_pre_load_url": "",
+            "hot_activity_id": 0,
+            "jump_target": 1,
+            "landingpage_download_style": 1,
+            "lottery_id": 0,
+            "macro_replace_priority": 0,
+            "middle_click_urls": [],
+            "middle_show_urls": [],
+            "open_whitelist": [
+              "mimarket",
+              "meituanwaimai",
+              "imeituan",
+              "kfcapplinkurl",
+              "qdreader",
+              "lietou",
+              "wireless1688",
+              "taobaolite",
+              "lazyaudio",
+              "music",
+              "cmblife",
+              "pinduoduo",
+              "wtloginmqq",
+              "music://",
+              "hiapplink",
+              "bocmbankpsn",
+              "higame",
+              "tmall",
+              "openapp.jdmobile",
+              "mstore",
+              "hwread",
+              "App-prefs",
+              "yuanbao",
+              "appmarket",
+              "himovie",
+              "QDReader",
+              "itms-apps",
+              "pddopen",
+              "qqmusic",
+              "market",
+              "duappmoblink",
+              "hshop",
+              "tbopen",
+              "weixin",
+              "piaxiya",
+              "soulapp",
+              "vmall",
+              "hunyuan",
+              "mqqapi",
+              "uclink",
+              "hwt",
+              "tongyi",
+              "soul",
+              "mqq",
+              "samsungapps",
+              "ccbapp",
+              "taobao",
+              "mqqopensdkapi",
+              "mcloud://",
+              "qkscanking",
+              "mqqwpa",
+              "myhuawei",
+              "baiduboxapp://",
+              "yocial://plaza/?tab=0",
+              "fleamarket",
+              "alipay",
+              "hwmediacenter",
+              "dewulink",
+              "upwallet",
+              "ccbdemo",
+              "alipays",
+              "hiapp",
+              "eshopapp",
+              "doubao",
+              "cloudapp",
+              "meiju",
+              "podcasts",
+              "midea-meiju",
+              "eleme",
+              "amapuri",
+              "honormarket",
+              "baiduboxapp",
+              "mqqopensdkapi:",
+              "qklink",
+              "vivomarket"
+            ],
+            "preload_landingpage": 0,
+            "product_id": 0,
+            "report_time": 0,
+            "sales_type": 73,
+            "share_info": {},
+            "shop_id": 0,
+            "show_1s_urls": [],
+            "show_urls": [
+              "https://1252500002-0.m.ctrmi.cn/t/ad2?eid=1252500002&sdr=clt&ac=0&adid=__ANDROIDID__&mac=__MAC__&osv=__OSVS__&ts=__TS__&oaid=__OAIDMD5__&rqid=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3WgHStC86QTLgkX5P83ezgnNtJC80xLiw7kJ4P6aghP7la_wyaslTyqXJtrNQ0u6qhgBA9gflp8Kb2Oa_aaSZHo7CsUZAkXoJQo9Il3jHeMJg&ip=101.87.134.65&idfa=__IDFAMD5__&mac1=__MAC1__&imei=__IMEI__&caid=__CAID__&caid1=__CAID1__&os=0&ua=__UA__"
+            ],
+            "special_industry": false,
+            "special_industry_style": 0,
+            "special_industry_tips": "",
+            "store_callup_card": false,
+            "store_dplink_xiaomi": "",
+            "top_live_stay_time_seconds": 0,
+            "track_id": "pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3WgHStC86QTLgkX5P83ezgnNtJC80xLiw7kJ4P6aghP7la_wyaslTyqXJtrNQ0u6qhgBA9gflp8Kb2Oa_aaSZHo7CsUZAkXoJQo9Il3jHeMJg",
+            "up_mid": 0,
+            "upzone_entrance_report_id": 0,
+            "upzone_entrance_type": 0,
+            "use_ad_web_v2": true,
+            "user_cancel_jump_type": 0,
+            "user_cancel_jump_url": "",
+            "vipshop_fast_framework": 0
+          },
+          "creative_style": 4
+        },
+        "three_point_v2": [
+          {
+            "title": "反馈",
+            "subtitle": "(选择后将优化首页此类内容)",
+            "reasons": [
+              {
+                "id": 1,
+                "name": "恐怖血腥",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 2,
+                "name": "色情低俗",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 3,
+                "name": "封面恶心",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 4,
+                "name": "标题党/封面党",
+                "toast": "将优化首页此类内容"
+              }
+            ],
+            "type": "feedback"
+          },
+          {
+            "title": "我不想看",
+            "subtitle": "(选择后将减少相似内容推荐)",
+            "reasons": [
+              {
+                "id": 4,
+                "name": "UP主:阿维塔",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 12,
+                "name": "此类内容过多",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 13,
+                "name": "推荐过",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 1,
+                "name": "这个内容",
+                "toast": "将减少相似内容推荐"
+              }
+            ],
+            "type": "dislike"
+          }
+        ],
+        "track_id": "all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "three_point_meta": {
+          "panel_type": 1,
+          "share_origin": "tm_inline",
+          "share_id": "tm.recommend.ugc.0",
+          "functional_buttons": [
+            {
+              "type": 1,
+              "button_metas": [
+                {
+                  "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/lJVNJwZCfW.png",
+                  "text": "我不想看"
+                }
+              ]
+            },
+            {
+              "type": 2,
+              "button_metas": [
+                {
+                  "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/NyPAqcn0QF.png",
+                  "text": "稍后再看"
+                }
+              ]
+            },
+            {
+              "type": 3,
+              "button_metas": [
+                {
+                  "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/1gIJ91DqKx.png",
+                  "text": "收藏",
+                  "button_status": "collect"
+                },
+                {
+                  "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/MqCrPs0cNW.png",
+                  "text": "收藏",
+                  "button_status": "collected"
+                }
+              ]
+            },
+            {
+              "type": 4,
+              "button_metas": [
+                {
+                  "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/TVoxpmCjvd.png",
+                  "text": "倍速播放",
+                  "button_status": "0.5x"
+                },
+                {
+                  "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/gRhcAhjuAN.png",
+                  "text": "倍速播放",
+                  "button_status": "0.75x"
+                },
+                {
+                  "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/3cjWGnLzWt.png",
+                  "text": "倍速播放",
+                  "button_status": "1.0x"
+                },
+                {
+                  "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/qlwZFJfB9L.png",
+                  "text": "倍速播放",
+                  "button_status": "1.25x"
+                },
+                {
+                  "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/G9vdWrFHmt.png",
+                  "text": "倍速播放",
+                  "button_status": "1.5x"
+                },
+                {
+                  "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/shm60E8ATG.png",
+                  "text": "倍速播放",
+                  "button_status": "2.0x"
+                }
+              ]
+            },
+            {
+              "type": 5,
+              "button_metas": [
+                {
+                  "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/fPIoe4K0dA.png",
+                  "text": "自动播放"
+                }
+              ]
+            }
+          ]
+        },
+        "three_point_v": "v2",
+        "official_icon": 17,
+        "cover_left_text_1": "63万",
+        "cover_left_icon_1": 1,
+        "cover_left_1_content_description": "63万观看",
+        "cover_left_text_2": "101",
+        "cover_left_icon_2": 3,
+        "cover_left_2_content_description": "101弹幕",
+        "cover_right_text": "3:04",
+        "cover_right_content_description": "3分钟04秒",
+        "can_play": 1,
+        "like_button": {
+          "aid": 116023256748111,
+          "count": 1761,
+          "show_count": true,
+          "event": "like_click",
+          "event_v2": "button",
+          "like_resource": {
+            "url": "https://i0.hdslb.com/bfs/archive/b9f49c9b33532c5d05f5ea701ecd063f81910e94.json",
+            "content_hash": "c8b42c2a76890e703b15874175268b4b"
+          },
+          "dislike_resource": {
+            "url": "https://i0.hdslb.com/bfs/archive/8aee6952487d118b4207c1afa2fd38616bd7545a.json",
+            "content_hash": "bdbc35ebc88d178d1f409145dadec806"
+          },
+          "like_night_resource": {
+            "url": "https://i0.hdslb.com/bfs/archive/3ed718f59e9e9cf1ce148105c9db9559951d5a7d.json",
+            "content_hash": "bc9fecf2624a569c05cef8097e20eb37"
+          },
+          "dislike_night_resource": {
+            "url": "https://i0.hdslb.com/bfs/archive/c9a20055b712068bfe293878639dc9066ba2690b.json",
+            "content_hash": "c370e8d031381f4716d7564956a8b182"
+          }
+        },
+        "official_icon_v2": 17,
+        "share_plane": {
+          "title": "我不是主角谁是？",
+          "share_subtitle": "已观看63万次",
+          "desc": "阿维塔新春大片（ps：内有半人马出没）",
+          "cover": "http://i2.hdslb.com/bfs/archive/8fba68c909e3da413744a37831ef41b571aaac14.jpg",
+          "aid": 116023256748111,
+          "bvid": "BV1aWFCzdEaE",
+          "share_to": {
+            "copy": true,
+            "dynamic": true,
+            "im": true,
+            "more": true,
+            "qq": true,
+            "qzone": true,
+            "wechat": true,
+            "wechatmonment": true,
+            "weibo": true
+          },
+          "author": "阿维塔",
+          "author_id": 1150915963,
+          "short_link": "https://b23.tv/av116023256748111",
+          "play_number": "63万次",
+          "cid": 35863989168
+        },
+        "inline_progress_bar": {
+          "icon_drag": "https://i0.hdslb.com/bfs/archive/c1461e2c6ca97783ac0298b6ebb2d85d94b8f37c.json",
+          "icon_drag_hash": "31df8ce99de871afaa66a7a78f44deec",
+          "icon_stop": "https://i0.hdslb.com/bfs/archive/6ee2f9b016f20714705cb5b8f15da1446587d172.json",
+          "icon_stop_hash": "5648c2926c1c93eb2d30748994ba7b96"
+        }
+      },
+      {
+        "card_type": "small_cover_v2",
+        "card_goto": "av",
+        "goto": "av",
+        "param": "116000389334473",
+        "cover": "http://i2.hdslb.com/bfs/archive/94caab81b60f2bd79667dcb72582ed0e5ad7e92f.jpg",
+        "title": "走进中国超级工厂-迷你SSD硬盘制造全流程揭秘",
+        "uri": "bilibili://video/116000389334473?cid=35771910726&player_height=1080&player_preload=%7B%22expire_time%22%3A1770831483%2C%22cid%22%3A35771910726%2C%22quality%22%3A16%2C%22file_info%22%3A%7B%2216%22%3A%7B%22infos%22%3A%5B%7B%22filesize%22%3A36300668%2C%22timelength%22%3A587072%7D%5D%7D%7D%2C%22video_codecid%22%3A7%2C%22video_project%22%3Atrue%2C%22url%22%3A%22http%3A%2F%2Fupos-sz-mirrorzos.bilivideo.com%2Fupgcxcode%2F26%2F07%2F35771910726%2F35771910726-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026platform%3Dandroid%5Cu0026og%3Dhw%5Cu0026deadline%3D1770835083%5Cu0026nbs%3D1%5Cu0026uipk%3D5%5Cu0026gen%3Dplayurlv3%5Cu0026os%3Dzosbv%5Cu0026oi%3D1700234817%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026mid%3D7965443%5Cu0026upsig%3De11df7f83562f213aa5c52f493570a37%5Cu0026uparams%3De%2Cplatform%2Cog%2Cdeadline%2Cnbs%2Cuipk%2Cgen%2Cos%2Coi%2Ctrid%2Cmid%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D494728%5Cu0026f%3DU_0_0%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026orderid%3D0%2C3%22%2C%22accept_formats%22%3A%5B%7B%22quality%22%3A64%2C%22format%22%3A%22mp4720%22%2C%22description%22%3A%22%E9%AB%98%E6%B8%85%20720P%22%2C%22new_description%22%3A%22720P%20%E5%87%86%E9%AB%98%E6%B8%85%22%2C%22display_desc%22%3A%22720P%22%2C%22need_login%22%3Atrue%7D%2C%7B%22quality%22%3A16%2C%22format%22%3A%22mp4%22%2C%22description%22%3A%22%E6%B5%81%E7%95%85%20360P%22%2C%22new_description%22%3A%22360P%20%E6%B5%81%E7%95%85%22%2C%22display_desc%22%3A%22360P%22%7D%5D%2C%22backup_url%22%3A%5B%22http%3A%2F%2Fupos-sz-mirrorzos.bilivideo.com%2Fupgcxcode%2F26%2F07%2F35771910726%2F35771910726-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026nbs%3D1%5Cu0026uipk%3D5%5Cu0026deadline%3D1770835083%5Cu0026gen%3Dplayurlv3%5Cu0026os%3Dzosbv%5Cu0026mid%3D7965443%5Cu0026platform%3Dandroid%5Cu0026oi%3D1700234817%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026og%3Dhw%5Cu0026upsig%3Dc5ebfab83da29021c7fbf771f27822f2%5Cu0026uparams%3De%2Cnbs%2Cuipk%2Cdeadline%2Cgen%2Cos%2Cmid%2Cplatform%2Coi%2Ctrid%2Cog%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D494728%5Cu0026f%3DU_0_0%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026orderid%3D1%2C3%22%2C%22http%3A%2F%2Fupos-sz-mirrorzos.bilivideo.com%2Fupgcxcode%2F26%2F07%2F35771910726%2F35771910726-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026nbs%3D1%5Cu0026platform%3Dandroid%5Cu0026gen%3Dplayurlv3%5Cu0026og%3Dhw%5Cu0026deadline%3D1770835083%5Cu0026oi%3D1700234817%5Cu0026mid%3D7965443%5Cu0026uipk%3D5%5Cu0026os%3Dzosbv%5Cu0026upsig%3Ddd4b9e4dcc701c4c9d111a3863575bdc%5Cu0026uparams%3De%2Ctrid%2Cnbs%2Cplatform%2Cgen%2Cog%2Cdeadline%2Coi%2Cmid%2Cuipk%2Cos%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D494728%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026orderid%3D2%2C3%22%5D%2C%22union_player%22%3A%7B%22biz_type%22%3A1%2C%22dimension%22%3A%7B%22width%22%3A1920%2C%22height%22%3A1080%7D%2C%22aid%22%3A116000389334473%7D%2C%22extra_info%22%3A%7B%7D%7D&player_rotate=0&player_width=1920&report_flow_data=%7B%22flow_card_type%22%3A%22av%22%2C%22flow_source%22%3A%22ann_dssm_u2i%24dssm_u2u%22%7D&trackid=all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "three_point": {
+          "dislike_reasons": [
+            {
+              "id": 4,
+              "name": "UP主:好奇制造工厂",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 3,
+              "name": "频道:SSD",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 12,
+              "name": "此类内容过多",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 13,
+              "name": "推荐过",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 1,
+              "name": "这个内容",
+              "toast": "将减少相似内容推荐"
+            }
+          ],
+          "feedbacks": [
+            {
+              "id": 1,
+              "name": "恐怖血腥",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 2,
+              "name": "色情低俗",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 3,
+              "name": "封面恶心",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 4,
+              "name": "标题党/封面党",
+              "toast": "将优化首页此类内容"
+            }
+          ],
+          "watch_later": 1
+        },
+        "args": {
+          "up_id": 504658841,
+          "up_name": "好奇制造工厂",
+          "tid": 10544,
+          "tname": "SSD",
+          "aid": 116000389334473
+        },
+        "player_args": {
+          "aid": 116000389334473,
+          "cid": 35771910726,
+          "type": "av",
+          "duration": 588
+        },
+        "idx": 1770827891,
+        "three_point_v2": [
+          {
+            "title": "添加至稍后再看",
+            "type": "watch_later",
+            "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/NyPAqcn0QF.png"
+          },
+          {
+            "title": "反馈",
+            "subtitle": "(选择后将优化首页此类内容)",
+            "reasons": [
+              {
+                "id": 1,
+                "name": "恐怖血腥",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 2,
+                "name": "色情低俗",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 3,
+                "name": "封面恶心",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 4,
+                "name": "标题党/封面党",
+                "toast": "将优化首页此类内容"
+              }
+            ],
+            "type": "feedback"
+          },
+          {
+            "title": "我不想看",
+            "subtitle": "(选择后将减少相似内容推荐)",
+            "reasons": [
+              {
+                "id": 4,
+                "name": "UP主:好奇制造工厂",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 3,
+                "name": "频道:SSD",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 12,
+                "name": "此类内容过多",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 13,
+                "name": "推荐过",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 1,
+                "name": "这个内容",
+                "toast": "将减少相似内容推荐"
+              }
+            ],
+            "type": "dislike"
+          }
+        ],
+        "track_id": "all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "talk_back": "视频,走进中国超级工厂-迷你SSD硬盘制造全流程揭秘,12.7万观看,502弹幕,时长9分钟48秒,UP主好奇制造工厂,",
+        "report_flow_data": "{\"flow_card_type\":\"av\",\"flow_source\":\"ann_dssm_u2i$dssm_u2u\"}",
+        "three_point_v": "v2",
+        "cover_left_text_1": "12.7万",
+        "cover_left_icon_1": 1,
+        "cover_left_1_content_description": "12.7万观看",
+        "cover_left_text_2": "502",
+        "cover_left_icon_2": 3,
+        "cover_left_2_content_description": "502弹幕",
+        "cover_right_text": "9:48",
+        "cover_right_content_description": "9分钟48秒",
+        "desc_button": {
+          "text": "好奇制造工厂",
+          "uri": "bilibili://space/504658841",
+          "event": "nickname",
+          "type": 1
+        },
+        "can_play": 1,
+        "goto_icon": {
+          "icon_url": "https://i0.hdslb.com/bfs/activity-plat/static/20230227/0977767b2e79d8ad0a36a731068a83d7/077GOeHOfO.png",
+          "icon_night_url": "https://i0.hdslb.com/bfs/activity-plat/static/20230227/0977767b2e79d8ad0a36a731068a83d7/ldbCXtkoK2.png",
+          "icon_width": 16,
+          "icon_height": 16
+        },
+        "cover_info_priority": 123
+      },
+      {
+        "card_type": "small_cover_v2",
+        "card_goto": "av",
+        "goto": "av",
+        "param": "115921100279782",
+        "cover": "http://i1.hdslb.com/bfs/archive/52c16bd7c947df1f1afa94dd903295c3a527d51b.jpg",
+        "title": "【2026款首发拆机评测】惠普HP Z2 Mini G1i 台式mini迷你工作站主机现场拆机U9-285K配置128GB内存+2T固态搭载RTXPro2000",
+        "uri": "bilibili://video/115921100279782?cid=35483617077&player_height=2160&player_preload=%7B%22expire_time%22%3A1770831483%2C%22cid%22%3A35483617077%2C%22quality%22%3A16%2C%22file_info%22%3A%7B%2216%22%3A%7B%22infos%22%3A%5B%7B%22filesize%22%3A20895677%2C%22timelength%22%3A527001%7D%5D%7D%7D%2C%22video_codecid%22%3A7%2C%22video_project%22%3Atrue%2C%22url%22%3A%22http%3A%2F%2Fupos-sz-estgcos.bilivideo.com%2Fupgcxcode%2F77%2F70%2F35483617077%2F35483617077-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026nbs%3D1%5Cu0026deadline%3D1770835083%5Cu0026oi%3D1700234817%5Cu0026mid%3D7965443%5Cu0026uipk%3D5%5Cu0026platform%3Dandroid%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026gen%3Dplayurlv3%5Cu0026os%3Destgcos%5Cu0026og%3Dcos%5Cu0026upsig%3De8041232b26dd832854e1c7ea1e59809%5Cu0026uparams%3De%2Cnbs%2Cdeadline%2Coi%2Cmid%2Cuipk%2Cplatform%2Ctrid%2Cgen%2Cos%2Cog%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D317201%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026orderid%3D0%2C3%22%2C%22accept_formats%22%3A%5B%7B%22quality%22%3A64%2C%22format%22%3A%22mp4720%22%2C%22description%22%3A%22%E9%AB%98%E6%B8%85%20720P%22%2C%22new_description%22%3A%22720P%20%E5%87%86%E9%AB%98%E6%B8%85%22%2C%22display_desc%22%3A%22720P%22%2C%22need_login%22%3Atrue%7D%2C%7B%22quality%22%3A16%2C%22format%22%3A%22mp4%22%2C%22description%22%3A%22%E6%B5%81%E7%95%85%20360P%22%2C%22new_description%22%3A%22360P%20%E6%B5%81%E7%95%85%22%2C%22display_desc%22%3A%22360P%22%7D%5D%2C%22backup_url%22%3A%5B%22http%3A%2F%2Fupos-sz-mirrorcos.bilivideo.com%2Fupgcxcode%2F77%2F70%2F35483617077%2F35483617077-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026og%3Dcos%5Cu0026oi%3D1700234817%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026mid%3D7965443%5Cu0026nbs%3D1%5Cu0026gen%3Dplayurlv3%5Cu0026os%3Dcosbv%5Cu0026deadline%3D1770835083%5Cu0026uipk%3D5%5Cu0026platform%3Dandroid%5Cu0026upsig%3D67b4df547660746fb1b54e248daee631%5Cu0026uparams%3De%2Cog%2Coi%2Ctrid%2Cmid%2Cnbs%2Cgen%2Cos%2Cdeadline%2Cuipk%2Cplatform%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D317201%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026agrr%3D0%5Cu0026orderid%3D1%2C3%22%2C%22http%3A%2F%2Fupos-sz-mirrorcosb.bilivideo.com%2Fupgcxcode%2F77%2F70%2F35483617077%2F35483617077-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026uipk%3D5%5Cu0026gen%3Dplayurlv3%5Cu0026os%3Dcosbbv%5Cu0026og%3Dcos%5Cu0026platform%3Dandroid%5Cu0026deadline%3D1770835083%5Cu0026oi%3D1700234817%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026mid%3D7965443%5Cu0026nbs%3D1%5Cu0026upsig%3D6b50244d7c910bf643f1ab921ee1eefa%5Cu0026uparams%3De%2Cuipk%2Cgen%2Cos%2Cog%2Cplatform%2Cdeadline%2Coi%2Ctrid%2Cmid%2Cnbs%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D317201%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026orderid%3D2%2C3%22%5D%2C%22union_player%22%3A%7B%22biz_type%22%3A1%2C%22dimension%22%3A%7B%22width%22%3A3840%2C%22height%22%3A2160%7D%2C%22aid%22%3A115921100279782%7D%2C%22extra_info%22%3A%7B%7D%7D&player_rotate=0&player_width=3840&report_flow_data=%7B%22flow_card_type%22%3A%22av%22%2C%22flow_source%22%3A%22ann_dssm_u2i_28d%24ann_dssm_u2i%22%7D&trackid=all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "three_point": {
+          "dislike_reasons": [
+            {
+              "id": 4,
+              "name": "UP主:锐哥评测站",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 3,
+              "name": "频道:惠普",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 12,
+              "name": "此类内容过多",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 13,
+              "name": "推荐过",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 1,
+              "name": "这个内容",
+              "toast": "将减少相似内容推荐"
+            }
+          ],
+          "feedbacks": [
+            {
+              "id": 1,
+              "name": "恐怖血腥",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 2,
+              "name": "色情低俗",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 3,
+              "name": "封面恶心",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 4,
+              "name": "标题党/封面党",
+              "toast": "将优化首页此类内容"
+            }
+          ],
+          "watch_later": 1
+        },
+        "args": {
+          "up_id": 2059679324,
+          "up_name": "锐哥评测站",
+          "tid": 300483,
+          "tname": "惠普",
+          "aid": 115921100279782
+        },
+        "player_args": {
+          "aid": 115921100279782,
+          "cid": 35483617077,
+          "type": "av",
+          "duration": 528
+        },
+        "idx": 1770827890,
+        "three_point_v2": [
+          {
+            "title": "添加至稍后再看",
+            "type": "watch_later",
+            "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/NyPAqcn0QF.png"
+          },
+          {
+            "title": "反馈",
+            "subtitle": "(选择后将优化首页此类内容)",
+            "reasons": [
+              {
+                "id": 1,
+                "name": "恐怖血腥",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 2,
+                "name": "色情低俗",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 3,
+                "name": "封面恶心",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 4,
+                "name": "标题党/封面党",
+                "toast": "将优化首页此类内容"
+              }
+            ],
+            "type": "feedback"
+          },
+          {
+            "title": "我不想看",
+            "subtitle": "(选择后将减少相似内容推荐)",
+            "reasons": [
+              {
+                "id": 4,
+                "name": "UP主:锐哥评测站",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 3,
+                "name": "频道:惠普",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 12,
+                "name": "此类内容过多",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 13,
+                "name": "推荐过",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 1,
+                "name": "这个内容",
+                "toast": "将减少相似内容推荐"
+              }
+            ],
+            "type": "dislike"
+          }
+        ],
+        "track_id": "all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "talk_back": "视频,【2026款首发拆机评测】惠普HP Z2 Mini G1i 台式mini迷你工作站主机现场拆机U9-285K配置128GB内存+2T固态搭载RTXPro2000,6346观看,4弹幕,时长8分钟48秒,UP主锐哥评测站,",
+        "report_flow_data": "{\"flow_card_type\":\"av\",\"flow_source\":\"ann_dssm_u2i_28d$ann_dssm_u2i\"}",
+        "three_point_v": "v2",
+        "cover_left_text_1": "6346",
+        "cover_left_icon_1": 1,
+        "cover_left_1_content_description": "6346观看",
+        "cover_left_text_2": "4",
+        "cover_left_icon_2": 3,
+        "cover_left_2_content_description": "4弹幕",
+        "cover_right_text": "8:48",
+        "cover_right_content_description": "8分钟48秒",
+        "desc_button": {
+          "text": "锐哥评测站",
+          "uri": "bilibili://space/2059679324",
+          "event": "nickname",
+          "type": 1
+        },
+        "can_play": 1,
+        "goto_icon": {
+          "icon_url": "https://i0.hdslb.com/bfs/activity-plat/static/20230227/0977767b2e79d8ad0a36a731068a83d7/077GOeHOfO.png",
+          "icon_night_url": "https://i0.hdslb.com/bfs/activity-plat/static/20230227/0977767b2e79d8ad0a36a731068a83d7/ldbCXtkoK2.png",
+          "icon_width": 16,
+          "icon_height": 16
+        },
+        "cover_info_priority": 123
+      },
+      {
+        "card_type": "small_cover_v2",
+        "card_goto": "av",
+        "goto": "av",
+        "param": "115983477900737",
+        "cover": "http://i0.hdslb.com/bfs/archive/a0b4812310eb0a506583fe63b60afa8eaa6d2e42.jpg",
+        "title": "Cloudflare 官方正式入驻B站啦!欢迎大家持续关注!",
+        "uri": "bilibili://video/115983477900737?cid=35708405019&player_height=1080&player_preload=%7B%22expire_time%22%3A1770831483%2C%22cid%22%3A35708405019%2C%22quality%22%3A16%2C%22file_info%22%3A%7B%2216%22%3A%7B%22infos%22%3A%5B%7B%22filesize%22%3A905860%2C%22timelength%22%3A30037%7D%5D%7D%7D%2C%22video_codecid%22%3A7%2C%22video_project%22%3Atrue%2C%22url%22%3A%22http%3A%2F%2F14.17.92.11%2Fupgcxcode%2F19%2F50%2F35708405019%2F35708405019-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026nbs%3D1%5Cu0026uipk%3D5%5Cu0026platform%3Dandroid%5Cu0026oi%3D1700234817%5Cu0026trid%3D0000a133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026gen%3Dplayurlv3%5Cu0026og%3Dali%5Cu0026deadline%3D1770835083%5Cu0026mid%3D7965443%5Cu0026os%3Dbcache%5Cu0026upsig%3D54310e89fd2f3e7bafc91bdf5b3018bc%5Cu0026uparams%3De%2Cnbs%2Cuipk%2Cplatform%2Coi%2Ctrid%2Cgen%2Cog%2Cdeadline%2Cmid%2Cos%5Cu0026cdnid%3D61310%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D241562%5Cu0026lrs%3D52%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026orderid%3D0%2C3%22%2C%22accept_formats%22%3A%5B%7B%22quality%22%3A64%2C%22format%22%3A%22mp4720%22%2C%22description%22%3A%22%E9%AB%98%E6%B8%85%20720P%22%2C%22new_description%22%3A%22720P%20%E5%87%86%E9%AB%98%E6%B8%85%22%2C%22display_desc%22%3A%22720P%22%2C%22need_login%22%3Atrue%7D%2C%7B%22quality%22%3A16%2C%22format%22%3A%22mp4%22%2C%22description%22%3A%22%E6%B5%81%E7%95%85%20360P%22%2C%22new_description%22%3A%22360P%20%E6%B5%81%E7%95%85%22%2C%22display_desc%22%3A%22360P%22%7D%5D%2C%22backup_url%22%3A%5B%22http%3A%2F%2Fupos-sz-estgoss.bilivideo.com%2Fupgcxcode%2F19%2F50%2F35708405019%2F35708405019-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026mid%3D7965443%5Cu0026nbs%3D1%5Cu0026platform%3Dandroid%5Cu0026oi%3D1700234817%5Cu0026uipk%3D5%5Cu0026gen%3Dplayurlv3%5Cu0026os%3Destgoss%5Cu0026og%3Dali%5Cu0026deadline%3D1770835083%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026upsig%3D993de22c3d163a5f2209ce299fd0a8be%5Cu0026uparams%3De%2Cmid%2Cnbs%2Cplatform%2Coi%2Cuipk%2Cgen%2Cos%2Cog%2Cdeadline%2Ctrid%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D241562%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026orderid%3D1%2C3%22%2C%22http%3A%2F%2Fupos-sz-estgoss.bilivideo.com%2Fupgcxcode%2F19%2F50%2F35708405019%2F35708405019-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026deadline%3D1770835083%5Cu0026oi%3D1700234817%5Cu0026nbs%3D1%5Cu0026uipk%3D5%5Cu0026platform%3Dandroid%5Cu0026os%3Destgoss%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026mid%3D7965443%5Cu0026gen%3Dplayurlv3%5Cu0026og%3Dali%5Cu0026upsig%3Dcc70090fbdfc0d0788ec82592ac6451d%5Cu0026uparams%3De%2Cdeadline%2Coi%2Cnbs%2Cuipk%2Cplatform%2Cos%2Ctrid%2Cmid%2Cgen%2Cog%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D241562%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026orderid%3D2%2C3%22%5D%2C%22union_player%22%3A%7B%22biz_type%22%3A1%2C%22dimension%22%3A%7B%22width%22%3A1920%2C%22height%22%3A1080%7D%2C%22aid%22%3A115983477900737%7D%2C%22extra_info%22%3A%7B%7D%7D&player_rotate=0&player_width=1920&report_flow_data=%7B%22flow_card_type%22%3A%22av%22%2C%22flow_source%22%3A%22ann_dssm_u2i_28d%22%7D&trackid=all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "three_point": {
+          "dislike_reasons": [
+            {
+              "id": 4,
+              "name": "UP主:Cloudflare中国官方",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 3,
+              "name": "频道:cloudflare",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 12,
+              "name": "此类内容过多",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 13,
+              "name": "推荐过",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 1,
+              "name": "这个内容",
+              "toast": "将减少相似内容推荐"
+            }
+          ],
+          "feedbacks": [
+            {
+              "id": 1,
+              "name": "恐怖血腥",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 2,
+              "name": "色情低俗",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 3,
+              "name": "封面恶心",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 4,
+              "name": "标题党/封面党",
+              "toast": "将优化首页此类内容"
+            }
+          ],
+          "watch_later": 1
+        },
+        "args": {
+          "up_id": 3690991309556135,
+          "up_name": "Cloudflare中国官方",
+          "tid": 7410272,
+          "tname": "cloudflare",
+          "aid": 115983477900737
+        },
+        "player_args": {
+          "aid": 115983477900737,
+          "cid": 35708405019,
+          "type": "av",
+          "duration": 31
+        },
+        "idx": 1770827889,
+        "three_point_v2": [
+          {
+            "title": "添加至稍后再看",
+            "type": "watch_later",
+            "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/NyPAqcn0QF.png"
+          },
+          {
+            "title": "反馈",
+            "subtitle": "(选择后将优化首页此类内容)",
+            "reasons": [
+              {
+                "id": 1,
+                "name": "恐怖血腥",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 2,
+                "name": "色情低俗",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 3,
+                "name": "封面恶心",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 4,
+                "name": "标题党/封面党",
+                "toast": "将优化首页此类内容"
+              }
+            ],
+            "type": "feedback"
+          },
+          {
+            "title": "我不想看",
+            "subtitle": "(选择后将减少相似内容推荐)",
+            "reasons": [
+              {
+                "id": 4,
+                "name": "UP主:Cloudflare中国官方",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 3,
+                "name": "频道:cloudflare",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 12,
+                "name": "此类内容过多",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 13,
+                "name": "推荐过",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 1,
+                "name": "这个内容",
+                "toast": "将减少相似内容推荐"
+              }
+            ],
+            "type": "dislike"
+          }
+        ],
+        "track_id": "all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "talk_back": "视频,Cloudflare 官方正式入驻B站啦!欢迎大家持续关注!,76.6万观看,1125弹幕,时长0分钟31秒,UP主Cloudflare中国官方,5万点赞,",
+        "report_flow_data": "{\"flow_card_type\":\"av\",\"flow_source\":\"ann_dssm_u2i_28d\"}",
+        "three_point_v": "v2",
+        "cover_left_text_1": "76.6万",
+        "cover_left_icon_1": 1,
+        "cover_left_1_content_description": "76.6万观看",
+        "cover_left_text_2": "1125",
+        "cover_left_icon_2": 3,
+        "cover_left_2_content_description": "1125弹幕",
+        "cover_right_text": "0:31",
+        "cover_right_content_description": "0分钟31秒",
+        "rcmd_reason": "5万点赞",
+        "official_icon": 17,
+        "can_play": 1,
+        "rcmd_reason_style": {
+          "text": "5万点赞",
+          "text_color": "#FF6633",
+          "bg_color": "#FFF1ED",
+          "border_color": "#FFF1ED",
+          "text_color_night": "#BF5330",
+          "bg_color_night": "#3D2D29",
+          "border_color_night": "#3D2D29",
+          "bg_style": 1
+        },
+        "cover_info_priority": 123
+      },
+      {
+        "card_type": "small_cover_v2",
+        "card_goto": "av",
+        "goto": "av",
+        "param": "116010220787094",
+        "cover": "http://i1.hdslb.com/bfs/archive/ba0716f56350bd0b388eab4a7eabd5394b8d1f7d.jpg",
+        "title": "我没想到这个小音箱会有这么好的声音",
+        "uri": "bilibili://video/116010220787094?cid=35808347673&player_height=1080&player_preload=%7B%22expire_time%22%3A1770831483%2C%22cid%22%3A35808347673%2C%22quality%22%3A16%2C%22file_info%22%3A%7B%2216%22%3A%7B%22infos%22%3A%5B%7B%22filesize%22%3A25198216%2C%22timelength%22%3A696600%7D%5D%7D%7D%2C%22video_codecid%22%3A7%2C%22video_project%22%3Atrue%2C%22url%22%3A%22http%3A%2F%2Fupos-sz-estghw.bilivideo.com%2Fupgcxcode%2F73%2F76%2F35808347673%2F35808347673-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026uipk%3D5%5Cu0026platform%3Dandroid%5Cu0026deadline%3D1770835083%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026gen%3Dplayurlv3%5Cu0026og%3Dhw%5Cu0026nbs%3D1%5Cu0026oi%3D1700234817%5Cu0026mid%3D7965443%5Cu0026os%3Destghw%5Cu0026upsig%3Da3a591d0931e971d577e479b6de6d44e%5Cu0026uparams%3De%2Cuipk%2Cplatform%2Cdeadline%2Ctrid%2Cgen%2Cog%2Cnbs%2Coi%2Cmid%2Cos%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D289634%5Cu0026f%3DU_0_0%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026orderid%3D0%2C3%22%2C%22accept_formats%22%3A%5B%7B%22quality%22%3A64%2C%22format%22%3A%22mp4720%22%2C%22description%22%3A%22%E9%AB%98%E6%B8%85%20720P%22%2C%22new_description%22%3A%22720P%20%E5%87%86%E9%AB%98%E6%B8%85%22%2C%22display_desc%22%3A%22720P%22%2C%22need_login%22%3Atrue%7D%2C%7B%22quality%22%3A16%2C%22format%22%3A%22mp4%22%2C%22description%22%3A%22%E6%B5%81%E7%95%85%20360P%22%2C%22new_description%22%3A%22360P%20%E6%B5%81%E7%95%85%22%2C%22display_desc%22%3A%22360P%22%7D%5D%2C%22backup_url%22%3A%5B%22http%3A%2F%2Fupos-sz-mirror08c.bilivideo.com%2Fupgcxcode%2F73%2F76%2F35808347673%2F35808347673-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026oi%3D1700234817%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026platform%3Dandroid%5Cu0026og%3Dhw%5Cu0026deadline%3D1770835083%5Cu0026mid%3D7965443%5Cu0026nbs%3D1%5Cu0026uipk%3D5%5Cu0026gen%3Dplayurlv3%5Cu0026os%3D08cbv%5Cu0026upsig%3D083bec46909566568b100d39c020d72a%5Cu0026uparams%3De%2Coi%2Ctrid%2Cplatform%2Cog%2Cdeadline%2Cmid%2Cnbs%2Cuipk%2Cgen%2Cos%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D289634%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026orderid%3D1%2C3%22%2C%22http%3A%2F%2Fupos-sz-mirrorhwb.bilivideo.com%2Fupgcxcode%2F73%2F76%2F35808347673%2F35808347673-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026gen%3Dplayurlv3%5Cu0026og%3Dhw%5Cu0026deadline%3D1770835083%5Cu0026oi%3D1700234817%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026uipk%3D5%5Cu0026platform%3Dandroid%5Cu0026os%3Dhwbbv%5Cu0026mid%3D7965443%5Cu0026nbs%3D1%5Cu0026upsig%3Da522a3ca8b36164f6651e45a8a33b10d%5Cu0026uparams%3De%2Cgen%2Cog%2Cdeadline%2Coi%2Ctrid%2Cuipk%2Cplatform%2Cos%2Cmid%2Cnbs%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D289634%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026orderid%3D2%2C3%22%5D%2C%22union_player%22%3A%7B%22biz_type%22%3A1%2C%22dimension%22%3A%7B%22width%22%3A1920%2C%22height%22%3A1080%7D%2C%22aid%22%3A116010220787094%7D%2C%22extra_info%22%3A%7B%7D%7D&player_rotate=0&player_width=1920&report_flow_data=%7B%22flow_card_type%22%3A%22av%22%2C%22flow_source%22%3A%22ann_dssm_u2i_28d%24ann_dssm_u2i%24dssm_u2u%22%7D&trackid=all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "three_point": {
+          "dislike_reasons": [
+            {
+              "id": 4,
+              "name": "UP主:山岳先生Q",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 3,
+              "name": "频道:音箱",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 12,
+              "name": "此类内容过多",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 13,
+              "name": "推荐过",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 1,
+              "name": "这个内容",
+              "toast": "将减少相似内容推荐"
+            }
+          ],
+          "feedbacks": [
+            {
+              "id": 1,
+              "name": "恐怖血腥",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 2,
+              "name": "色情低俗",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 3,
+              "name": "封面恶心",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 4,
+              "name": "标题党/封面党",
+              "toast": "将优化首页此类内容"
+            }
+          ],
+          "watch_later": 1
+        },
+        "args": {
+          "up_id": 3691006868327287,
+          "up_name": "山岳先生Q",
+          "tid": 180459,
+          "tname": "音箱",
+          "aid": 116010220787094
+        },
+        "player_args": {
+          "aid": 116010220787094,
+          "cid": 35808347673,
+          "type": "av",
+          "duration": 697
+        },
+        "idx": 1770827888,
+        "three_point_v2": [
+          {
+            "title": "添加至稍后再看",
+            "type": "watch_later",
+            "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/NyPAqcn0QF.png"
+          },
+          {
+            "title": "反馈",
+            "subtitle": "(选择后将优化首页此类内容)",
+            "reasons": [
+              {
+                "id": 1,
+                "name": "恐怖血腥",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 2,
+                "name": "色情低俗",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 3,
+                "name": "封面恶心",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 4,
+                "name": "标题党/封面党",
+                "toast": "将优化首页此类内容"
+              }
+            ],
+            "type": "feedback"
+          },
+          {
+            "title": "我不想看",
+            "subtitle": "(选择后将减少相似内容推荐)",
+            "reasons": [
+              {
+                "id": 4,
+                "name": "UP主:山岳先生Q",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 3,
+                "name": "频道:音箱",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 12,
+                "name": "此类内容过多",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 13,
+                "name": "推荐过",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 1,
+                "name": "这个内容",
+                "toast": "将减少相似内容推荐"
+              }
+            ],
+            "type": "dislike"
+          }
+        ],
+        "track_id": "all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "talk_back": "视频,我没想到这个小音箱会有这么好的声音,1.8万观看,20弹幕,时长11分钟37秒,UP主山岳先生Q,",
+        "report_flow_data": "{\"flow_card_type\":\"av\",\"flow_source\":\"ann_dssm_u2i_28d$ann_dssm_u2i$dssm_u2u\"}",
+        "three_point_v": "v2",
+        "cover_left_text_1": "1.8万",
+        "cover_left_icon_1": 1,
+        "cover_left_1_content_description": "1.8万观看",
+        "cover_left_text_2": "20",
+        "cover_left_icon_2": 3,
+        "cover_left_2_content_description": "20弹幕",
+        "cover_right_text": "11:37",
+        "cover_right_content_description": "11分钟37秒",
+        "desc_button": {
+          "text": "山岳先生Q",
+          "uri": "bilibili://space/3691006868327287",
+          "event": "nickname",
+          "type": 1
+        },
+        "can_play": 1,
+        "goto_icon": {
+          "icon_url": "https://i0.hdslb.com/bfs/activity-plat/static/20230227/0977767b2e79d8ad0a36a731068a83d7/077GOeHOfO.png",
+          "icon_night_url": "https://i0.hdslb.com/bfs/activity-plat/static/20230227/0977767b2e79d8ad0a36a731068a83d7/ldbCXtkoK2.png",
+          "icon_width": 16,
+          "icon_height": 16
+        },
+        "cover_info_priority": 123
+      },
+      {
+        "card_type": "cm_v2",
+        "card_goto": "ad_av",
+        "goto": "av",
+        "param": "114928392343329",
+        "cover": "http://i0.hdslb.com/bfs/archive/16851063603a0ef0c5689da044ef41a09d48f303.jpg",
+        "title": "减肥还是要靠邪修！",
+        "uri": "bilibili://video/114928392343329?cid=31325553167&player_height=2160&player_preload=%7B%22expire_time%22%3A1770831483%2C%22cid%22%3A31325553167%2C%22quality%22%3A16%2C%22file_info%22%3A%7B%2216%22%3A%7B%22infos%22%3A%5B%7B%22filesize%22%3A9554575%2C%22timelength%22%3A174235%7D%5D%7D%7D%2C%22video_codecid%22%3A7%2C%22video_project%22%3Atrue%2C%22url%22%3A%22http%3A%2F%2F183.131.147.7%2Fupgcxcode%2F67%2F31%2F31325553167%2F31325553167-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026nbs%3D1%5Cu0026os%3Dbcache%5Cu0026deadline%3D1770835083%5Cu0026trid%3D0000a133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026uipk%3D5%5Cu0026platform%3Dandroid%5Cu0026gen%3Dplayurlv3%5Cu0026og%3Dcos%5Cu0026oi%3D1700234817%5Cu0026mid%3D7965443%5Cu0026upsig%3Dd0ed4a6b62c444d6345d59bf88ae73ae%5Cu0026uparams%3De%2Cnbs%2Cos%2Cdeadline%2Ctrid%2Cuipk%2Cplatform%2Cgen%2Cog%2Coi%2Cmid%5Cu0026cdnid%3D6591%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D439290%5Cu0026lrs%3D30%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026orderid%3D0%2C3%22%2C%22accept_formats%22%3A%5B%7B%22quality%22%3A64%2C%22format%22%3A%22mp4720%22%2C%22description%22%3A%22%E9%AB%98%E6%B8%85%20720P%22%2C%22new_description%22%3A%22720P%20%E5%87%86%E9%AB%98%E6%B8%85%22%2C%22display_desc%22%3A%22720P%22%2C%22need_login%22%3Atrue%7D%2C%7B%22quality%22%3A16%2C%22format%22%3A%22mp4%22%2C%22description%22%3A%22%E6%B5%81%E7%95%85%20360P%22%2C%22new_description%22%3A%22360P%20%E6%B5%81%E7%95%85%22%2C%22display_desc%22%3A%22360P%22%7D%5D%2C%22backup_url%22%3A%5B%22http%3A%2F%2Fupos-sz-estgcos.bilivideo.com%2Fupgcxcode%2F67%2F31%2F31325553167%2F31325553167-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026platform%3Dandroid%5Cu0026oi%3D1700234817%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026nbs%3D1%5Cu0026gen%3Dplayurlv3%5Cu0026os%3Destgcos%5Cu0026deadline%3D1770835083%5Cu0026mid%3D7965443%5Cu0026uipk%3D5%5Cu0026og%3Dcos%5Cu0026upsig%3Da0f87477d11832a8ca5033b93935a4f1%5Cu0026uparams%3De%2Cplatform%2Coi%2Ctrid%2Cnbs%2Cgen%2Cos%2Cdeadline%2Cmid%2Cuipk%2Cog%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D439290%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026orderid%3D1%2C3%22%2C%22http%3A%2F%2Fupos-sz-mirrorcos.bilivideo.com%2Fupgcxcode%2F67%2F31%2F31325553167%2F31325553167-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026mid%3D7965443%5Cu0026gen%3Dplayurlv3%5Cu0026og%3Dcos%5Cu0026platform%3Dandroid%5Cu0026deadline%3D1770835083%5Cu0026os%3Dcosbv%5Cu0026nbs%3D1%5Cu0026uipk%3D5%5Cu0026oi%3D1700234817%5Cu0026upsig%3D64916a39565d1a28eca3857dac193c0f%5Cu0026uparams%3De%2Ctrid%2Cmid%2Cgen%2Cog%2Cplatform%2Cdeadline%2Cos%2Cnbs%2Cuipk%2Coi%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D439290%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026agrr%3D0%5Cu0026orderid%3D2%2C3%22%5D%2C%22union_player%22%3A%7B%22biz_type%22%3A1%2C%22dimension%22%3A%7B%22width%22%3A3840%2C%22height%22%3A2160%7D%2C%22aid%22%3A114928392343329%7D%2C%22extra_info%22%3A%7B%7D%7D&player_rotate=0&player_width=3840&trackid=all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "three_point": {
+          "dislike_reasons": [
+            {
+              "id": 1,
+              "name": "这个内容",
+              "toast": "将减少相似内容推荐"
+            }
+          ]
+        },
+        "args": {
+          "up_id": 16464200,
+          "up_name": "超能努努-",
+          "tid": 28960155,
+          "tname": "3分钟分享一个科学知识",
+          "aid": 114928392343329
+        },
+        "player_args": {
+          "aid": 114928392343329,
+          "cid": 31325553167,
+          "type": "av",
+          "duration": 175
+        },
+        "idx": 1770827887,
+        "ad_info": {
+          "creative_id": 973698035,
+          "creative_type": 3,
+          "card_type": 1,
+          "creative_content": {
+            "title": "减肥还是要靠邪修！",
+            "description": "逆袭成功",
+            "video_id": 114928392343329,
+            "image_url": "https://i0.hdslb.com/bfs/sycp/sanlian/image/362aebfd63d54c19ae19690cc9f1f10c.jpeg",
+            "image_md5": "b30cafbb3af3c5b41eb3a74d03c8a489",
+            "url": "https://www.bilibili.com/video/av114928392343329?trackid=all_0.router-pegasus-2479124-zqd4j.1770827883473.647&track_id=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&caid=__CAID__&resource_id=__RESOURCEID__&source_id=1899&from_spmid=ad.tianma.tm-recommendation-card.0&request_id=1770827883498q172a24a75a96q9030&creative_id=850524544&linked_creative_id=973698035&nature_ad=1&native_mode=1",
+            "click_url": "https://wcp.taobao.com/adstrack/track.json?channel=2200803434281&taskId=942096489&app=31&recoverTag=a90b647004f548f88175f1fd3f68486c&action=2&imeiMd5=__IMEI__&idfa=__IDFA__&idfaMd5=__IDFAMD5__&oaid=__OAID__&oaidMd5=__OAIDMD5__&mac=__MAC__&mac1Md5=__MAC1__&ua=__UA__&timestamp=__TS__&androididMd5=__ANDROIDID__&cid=850524544&os=0&requestId=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&traceId=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&advertiserId=3792996&ip=101.87.134.65&groupId=23518939&adid=174568048&callbackUrl=https%3a%2f%2fcm.bilibili.com%2fconv%2fapi%2fconversion%2fad%2fcb%2fv1%3ftrack_id%3dpbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&caid=__CAID__&model=__MODEL__",
+            "show_url": "https://wcp.taobao.com/adstrack/track.json?channel=2200803434281&taskId=942096489&app=31&recoverTag=a90b647004f548f88175f1fd3f68486c&action=1&imeiMd5=__IMEI__&idfa=__IDFA__&idfaMd5=__IDFAMD5__&oaid=__OAID__&oaidMd5=__OAIDMD5__&mac=__MAC__&mac1Md5=__MAC1__&ua=__UA__&timestamp=__TS__&androididMd5=__ANDROIDID__&cid=850524544&os=0&requestId=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&traceId=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&advertiserId=3792996&ip=101.87.134.65&groupId=23518939&adid=174568048&callbackUrl=https%3a%2f%2fcm.bilibili.com%2fconv%2fapi%2fconversion%2fad%2fcb%2fv1%3ftrack_id%3dpbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&caid=__CAID__&model=__MODEL__"
+          },
+          "ad_cb": "CNu9mwsQqI7BXRjz56XQAyDqTigBMOTA5wE46w5CHzE3NzA4Mjc4ODM0OThxMTcyYTI0YTc1YTk2cTkwMzBI6sfE7MQzUgbkuIrmtbdaBuS4iua1t2IG5Lit5Zu9aGRwAXiAgICAgAmAAQGIAQCSAQ0xMDEuODcuMTM0LjY1oAGjeagBiwyyASAjWaaxGvqW2gUz+f+DoNtspMAA/ZY1rmsyUquAzVkg+7oBrANodHRwczovL3d3dy5iaWxpYmlsaS5jb20vdmlkZW8vYXYxMTQ5MjgzOTIzNDMzMjk/dHJhY2tpZD1hbGxfMC5yb3V0ZXItcGVnYXN1cy0yNDc5MTI0LXpxZDRqLjE3NzA4Mjc4ODM0NzMuNjQ3JnRyYWNrX2lkPXBiYWVzLmFQY3BWWjY1VGJBTGRQMUw4c2NCajdsREp0aV9hZko4dzJxX1VYLVNiM1g3ZXRVd1dQMXdjWVFyRS1abDhvYXNvUFNBU2JZQ1ZkeDBsRWZ0VklNdmx4NkJRLWhQSE96VlBUSWxROUwxalFJJmNhaWQ9X19DQUlEX18mcmVzb3VyY2VfaWQ9X19SRVNPVVJDRUlEX18mc291cmNlX2lkPTE4OTkmZnJvbV9zcG1pZD1hZC50aWFubWEudG0tcmVjb21tZW5kYXRpb24tY2FyZC4wJnJlcXVlc3RfaWQ9MTc3MDgyNzg4MzQ5OHExNzJhMjRhNzVhOTZxOTAzMCZjcmVhdGl2ZV9pZD04NTA1MjQ1NDQmbGlua2VkX2NyZWF0aXZlX2lkPTk3MzY5ODAzNcIBATDSAQDYAUjgAYCU69wD6AGQ5AHwAQD4AaN5gAI9iAIAkgIAmAKo+QOgAuYKqAJPsAIBuAIAwALAmgzIAh/qAgE3+ALCigGIAwGSAwCoAwCwAwC4AwDIAwDSA8wBeyIxIjoiOTczNjk4MDM1IiwiMTEiOiIyMSIsIjEyIjoiMTg5OSIsIjEzIjoiMjIwOTU5MyIsIjE2IjoiMjIwOTU5M18xNzczMCIsIjIiOiIzNzkyOTk2IiwiMjQiOiIxIiwiMjUiOiIyMDUiLCIyNiI6IjI0NSIsIjMiOiIzNzkyOTk2IiwiNCI6Ijc2IiwiNSI6IjIwNyIsIjYiOiIzNzkyOTk2IiwiNyI6IjExNDkyODM5MjM0MzMyOSIsIjgiOiIxNjQ2NDIwMCJ94AMA6AMC8AMB+gMFb3RoZXKCBAludWxsOm51bGyIBKN5kAQAmAQBoAQDqgQHCPTI4CsQBKoEBwjhqosJEAG4BArABAXKBADQBADYBADiBMkCNTYueyJwc0lkIjoxMDg4MzcsInYyIjoiQk9RTTYya180VkdTckEtcHBwM0RfanVwb2k5X3YtcmhVNTFjdW5SUUZDdG9zdHpoOUdzeFpWZVZRMFFyUWp6R0dYUTBiM1hpRDRfbXNpbXQwRmhNaVVfWU85QnRHaEplbnVCYUFlNXpUUldOY2FncUQwWmNlbTN4NXdFNE5FOER2dUtXSVZVWUlCdHdHQWRscXBZdzU3SmEzVVNkdU1FMEJacF8ifTs2My57InBzSWQiOjEwODgyNywidjIiOiJHT0EifTs2NS57InBzSWQiOjEwODgwNCwidjIiOiJBS3h0cU1kSWJUV1BjdlU2UEZpdWNxMlRTVlVvRlZLR29iWHpIeG80VExMVi14aEIifTs3MC57InBzSWQiOjEwODgxMywidjIiOiJIZXlWcTBnIn3oBADwBAD6BPQGeyJhY2NlbGVyYXRlX2ZhY3RvciI6MS4wLCJhY2NlbGVyYXRlX2lkIjowLCJhZF90eXBlX2ZpeCI6ImNwbSIsImFkdnZfaW5mbyI6IntcImFkanVzdF9iZWZvcmVfY29zdFwiOlwiMTU1MjMuMzUyXCIsXCJhZGp1c3RfcmF0aW9cIjpcIjAuNjUwXCIsXCJiYWxhbmNlcl9pZFwiOjAsXCJiYWxhbmNlcl9yYXRpb1wiOlwiMC4wMDBcIixcImNoYXJnZV9leHBfa2V5X2RlcHRoXCI6XCJcIixcImNoYXJnZV9leHBfa2V5X2xpZ2h0XCI6XCJfY3BhX2Nvc3RfcGlkX3Y0XCIsXCJjb3N0X2RpZmZcIjpcIi01NDMzLjE3NFwifSIsImJpel90eXBlIjoxMiwiYml6X3R5cGVfZml4IjozLCJib29zdF9pbmZvIjoie1wiYmlkXCI6MTU1MjMsXCJib29zdF9iaWRcIjowLFwiY29zdFwiOjE4MzguMjcwMjYzNjcxODc1LFwiaWRcIjoxMDY4NDAsXCJvcmlfYmlkXCI6MTU1MjMsXCJzY29yZVwiOlwiMS4yMFwifSIsImNwYSI6IntcImNwYV9sZXZlbFwiOjIsXCJjcGFfc2V0XCI6MzIxMjB9IiwiY3BhVGFyZ2V0VHlwZSI6NSwiZnJvbVRyYWNraWQiOiJhbGxfMC5yb3V0ZXItcGVnYXN1cy0yNDc5MTI0LXpxZDRqLjE3NzA4Mjc4ODM0NzMuNjQ3IiwiaWFhX2NoZWF0X2Zsb3ciOjAsImlubmVyIjowLCJpc19jb21tZXJjZSI6MSwiaXNfb2NwY19hbnRvdV9vY3BtIjowLCJpc19vcmlnaW5hbF9hZCI6MSwiaXNfdHJhY2tpbmdfdXJscyI6MCwibWluaV9nYW1lX2lkIjoiIiwibWluaV9nYW1lX3Bvc2l0aW9uX2lkIjoiIiwibW9kZWxTY29yZSI6IntcImN0clwiOlwiMTU1MS41NzM5NzVcIixcImN2cl9sMFwiOlwiMzEuMjM2MjUwXCIsXCJmaW5hbF9wY3RyXCI6XCIxNTQ3LjIxNjQzMVwiLFwiZmluYWxfcGN2clwiOlwiMzEuMjM2MjUwXCJ9IiwidmlkZW9fdXBfbWlkIjoxNjQ2NDIwMH2ABQCQBSOQBVOQBVWQBY4CkAWaApAFwAKQBcICkAXFApAFywKQBc4CkAXTApAF1gKQBdgCkAXZApAF2gKQBd8CkAXhApAF4wKQBeUCkAXwApAF8QKQBfUCkAX/ApAFjAOQBY0DkAWTA5AFlAOQBZUDkAWYA5AFmQOQBZoDkAWbA5AFpQOQBacDkAW2A5AFtwOQBcADkAXBA5AFxAOQBc0DkAXgA5AF4QOQBeQDkAX1A5AF+AOQBf8DkAWHBJAFiQSQBbQEkAXJBJAFywSQBc0EkAWDBZAFhQWQBaAFkAWqBZAFrwWQBbEFkAW1BZAFxgWQBc4FkAXSBZAF0wWQBe8FkAWPBpAFowaQBaYGkAXaBpAF8AaQBfkGkAX/BpAFkweQBbsHkAXCB5AF9QeQBZURkAWhEZAF0hGgBaGegNDtkBq4BQXABbnuhgHIBQHgBQHoBQDyBZABQ0F3UUFTajQrZ0V3QlZWb2pYSkdYV1RKcWNWbDErUDVRVzBBUUJ4R2RRQUFnRDk5cHNqbFJKVUIxK1A1UWFBQjhPU2VVNmdCZ1BQSGxRT3dBUUhBQVpEa0FjZ0JCZTBCQUFDQVAvVUJBQUNBUDUwQ0FBQ0FQNlVDQUFDQVA2MENBQUNBUDdVQ0FBQ0FQdz09+AXw5J5TgAb/k+vcA4gGgPPHlQM=",
+          "resource": 1897,
+          "source": 1899,
+          "request_id": "1770827883498q172a24a75a96q9030",
+          "is_ad": true,
+          "cm_mark": 1,
+          "index": 1,
+          "is_ad_loc": true,
+          "card_index": 6,
+          "client_ip": "101.87.134.65",
+          "extra": {
+            "abtest": "{\"download_whitelist_duration\":10,\"download_whitelist_mode\":2,\"gaoneng_abtest\":\"{\\\"form_button_add\\\":1,\\\"auto_save_form\\\":0,\\\"form_auto_scroll\\\":1,\\\"form_auto_scroll_duration\\\":1500,\\\"form_auto_modal_location\\\":1,\\\"form_add_button_hide_on_view\\\":1,\\\"form_auto_location\\\":1,\\\"form_button_view_limit\\\":100,\\\"b_login_phone\\\":1}\"}",
+            "act_img": "",
+            "ad_content_type": 0,
+            "app_exp_params": "{\"story_live_enterprise_show_delay\":0,\"video_upper_cover_size\":0,\"story_live_goods_card_style\":{\"first_type\":1,\"second_type\":2,\"delay_time\":3000}}",
+            "appstore_priority": 0,
+            "appstore_url": "",
+            "bg_img": "",
+            "card": {
+              "ad_tag": "",
+              "ad_tag_style": {
+                "bg_border_color": "",
+                "bg_color": "",
+                "bg_color_night": "",
+                "border_color": "",
+                "border_color_night": "",
+                "img_height": 0,
+                "img_url": "",
+                "img_width": 0,
+                "text": "",
+                "text_color": "",
+                "text_color_night": "",
+                "type": 0
+              },
+              "adver": {
+                "adver_desc": "推荐了",
+                "adver_id": 16464200,
+                "adver_logo": "",
+                "adver_name": "超能努努-",
+                "adver_page_url": "https://space.bilibili.com/16464200",
+                "adver_type": 1,
+                "live_status": 0
+              },
+              "adver_account_id": 0,
+              "adver_logo": "",
+              "adver_mid": 16464200,
+              "adver_name": "超能努努-",
+              "adver_page_url": "https://space.bilibili.com/16464200",
+              "anim_in_enable": 0,
+              "callup_url": "",
+              "card_style": 0,
+              "card_type": 1,
+              "covers": [
+                {
+                  "gif_tag_show": false,
+                  "gif_url": "",
+                  "image_height": 0,
+                  "image_width": 0,
+                  "loop": 0,
+                  "url": "https://i0.hdslb.com/bfs/sycp/sanlian/image/362aebfd63d54c19ae19690cc9f1f10c.jpeg"
+                }
+              ],
+              "desc": "逆袭成功",
+              "desc_type": 0,
+              "download_area": 0,
+              "duration": "2:55",
+              "dynamic_text": "减肥还是要靠邪修！",
+              "enable_tag_move_up": 0,
+              "extra_desc": "",
+              "extreme_team_icon": "",
+              "extreme_team_status": false,
+              "feedback_panel": {
+                "close_rec_tips": "操作成功",
+                "feedback_panel_detail": [
+                  {
+                    "icon_url": "https://i0.hdslb.com/bfs/sycp/mng/201907/a53df8f189bb12666a39d10ad1babcf5.png",
+                    "jump_type": 1,
+                    "jump_url": "",
+                    "module_id": 1,
+                    "secondary_panel": [
+                      {
+                        "reason_id": 2,
+                        "text": "相似内容过多"
+                      },
+                      {
+                        "reason_id": 6,
+                        "text": "视频不感兴趣"
+                      },
+                      {
+                        "reason_id": 7,
+                        "text": "up主不感兴趣"
+                      },
+                      {
+                        "reason_id": 8,
+                        "text": "分区不感兴趣"
+                      }
+                    ],
+                    "sub_text": "（选择后将优化推广展示）",
+                    "text": "屏蔽推广"
+                  },
+                  {
+                    "icon_url": "https://i0.hdslb.com/bfs/sycp/mng/201907/2bc344ad3510da5cfdc7c7714abaeda4.png",
+                    "jump_type": 2,
+                    "jump_url": "https://cm.bilibili.com/ldad/light/popular-complain.html?creative_id=850524544&source_id=1899&complain_detail=eyJhZF90eXBlIjoxLCJhdmlkIjoxMTQ5MjgzOTIzNDMzMjksImV4cF9uYW1lIjoiIiwiZ3JhZGVfY29uY3JldGVfaWRfbWFwcGluZyI6IntcIjFcIjpcIjk3MzY5ODAzNVwiLFwiMTFcIjpcIjIxXCIsXCIxMlwiOlwiMTg5OVwiLFwiMTNcIjpcIjIyMDk1OTNcIixcIjE2XCI6XCIyMjA5NTkzXzE3NzMwXCIsXCIyXCI6XCIzNzkyOTk2XCIsXCIyNFwiOlwiMVwiLFwiMjVcIjpcIjIwNVwiLFwiMjZcIjpcIjI0NVwiLFwiM1wiOlwiMzc5Mjk5NlwiLFwiNFwiOlwiNzZcIixcIjVcIjpcIjIwN1wiLFwiNlwiOlwiMzc5Mjk5NlwiLFwiN1wiOlwiMTE0OTI4MzkyMzQzMzI5XCIsXCI4XCI6XCIxNjQ2NDIwMFwifSIsImltYWdlX2lkIjoxOTA2MDA2NSwibWF0ZXJpYWxfdHlwZSI6MSwic3RyYXRlZ3lfaWQiOjAsInRpdGxlX2lkIjo5MTc1OTczMiwidHJhaWwiOiI1Ni57XCJwc0lkXCI6MTA4ODM3LFwidjJcIjpcIkJPUU02MmtfNFZHU3JBLXBwcDNEX2p1cG9pOV92LXJoVTUxY3VuUlFGQ3Rvc3R6aDlHc3haVmVWUTBRclFqekdHWFEwYjNYaUQ0X21zaW10MEZoTWlVX1lPOUJ0R2hKZW51QmFBZTV6VFJXTmNhZ3FEMFpjZW0zeDV3RTRORThEdnVLV0lWVVlJQnR3R0FkbHFwWXc1N0phM1VTZHVNRTBCWnBfXCJ9OzYzLntcInBzSWRcIjoxMDg4MjcsXCJ2MlwiOlwiR09BXCJ9OzY1LntcInBzSWRcIjoxMDg4MDQsXCJ2MlwiOlwiQUt4dHFNZEliVFdQY3ZVNlBGaXVjcTJUU1ZVb0ZWS0dvYlh6SHhvNFRMTFYteGhCXCJ9OzcwLntcInBzSWRcIjoxMDg4MTMsXCJ2MlwiOlwiSGV5VnEwZ1wifSJ9&request_id=1770827883498q172a24a75a96q9030",
+                    "module_id": 2,
+                    "sub_text": "",
+                    "text": "我要投诉"
+                  },
+                  {
+                    "icon_url": "https://i0.hdslb.com/bfs/sycp/mng/201907/82480c4ef205c9b715d6e2ea7f5c4041.png",
+                    "jump_type": 2,
+                    "jump_url": "https://cm.bilibili.com/ldad/light/popular-introduce.html",
+                    "module_id": 3,
+                    "sub_text": "",
+                    "text": "我为什么会看到此推广"
+                  }
+                ],
+                "open_rec_tips": "将减少展示此类推广",
+                "panel_type_text": "推广",
+                "toast": "将减少相似推广推荐"
+              },
+              "goods_cur_price": "",
+              "goods_ori_price": "",
+              "imax_landing_page_v2": "",
+              "jump_url": "https://www.bilibili.com/video/av114928392343329?trackid=all_0.router-pegasus-2479124-zqd4j.1770827883473.647&track_id=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&caid=__CAID__&resource_id=__RESOURCEID__&source_id=1899&from_spmid=ad.tianma.tm-recommendation-card.0&request_id=1770827883498q172a24a75a96q9030&creative_id=850524544&linked_creative_id=973698035&nature_ad=1&native_mode=1",
+              "live_auto_play": false,
+              "live_booking_population_threshold": 100,
+              "live_room_area": "",
+              "live_room_popularity": 0,
+              "live_room_title": "",
+              "live_streamer_face": "",
+              "live_streamer_name": "",
+              "live_tag_show": false,
+              "long_desc": "",
+              "ori_mark_hidden": 0,
+              "original_style_level": 0,
+              "ott_jump_url": "",
+              "paid_message": "",
+              "pc_button": {
+                "button_text": ""
+              },
+              "playpage_card_style": 0,
+              "price_desc": "",
+              "price_symbol": "",
+              "quality_infos": [
+                {
+                  "bg_color": "#FFF1EDFF",
+                  "bg_color_night": "#3D2D29FF",
+                  "bg_style": 0,
+                  "border_color": "",
+                  "border_color_night": "",
+                  "icon_night": "",
+                  "is_bg": true,
+                  "text": "2千点赞",
+                  "text_color": "#FF6633FF",
+                  "text_color_night": "#BF5330FF"
+                }
+              ],
+              "rcmd_downward": 0,
+              "referral_pop_active_time": 0,
+              "referral_pop_time": 0,
+              "search_card_style": 0,
+              "story_interaction_style": 0,
+              "story_takeoff_interaction_style": 0,
+              "support_transition": false,
+              "title": "减肥还是要靠邪修！",
+              "transition": "",
+              "underframe_card_style": 0,
+              "underframe_icon_type": 0,
+              "universal_app": "",
+              "use_engine_author": false,
+              "use_multi_cover": false,
+              "video": {
+                "auto_play": true,
+                "auto_play_value": 0,
+                "avid": 114928392343329,
+                "biz_id": 31325553167,
+                "btn_dyc_color": false,
+                "btn_dyc_time": 0,
+                "cid": 31325553167,
+                "cover": "http://i0.hdslb.com/bfs/archive/a95440facde445da3acf8e14d52cb9fc486d679d.jpg",
+                "effective_duration": 0,
+                "egg_end_time": 0,
+                "egg_start_time": 0,
+                "ep_id": 0,
+                "from": "vupload",
+                "from_spmid": "",
+                "ip_dismiss_time": 0,
+                "ip_show_time": 0,
+                "orientation": 1,
+                "page": 0,
+                "press_trigger_time": 0,
+                "season_id": 0,
+                "url": ""
+              }
+            },
+            "click_area": 0,
+            "click_urls": [
+              "https://wcp.taobao.com/adstrack/track.json?channel=2200803434281&taskId=942096489&app=31&recoverTag=a90b647004f548f88175f1fd3f68486c&action=2&imeiMd5=__IMEI__&idfa=__IDFA__&idfaMd5=__IDFAMD5__&oaid=__OAID__&oaidMd5=__OAIDMD5__&mac=__MAC__&mac1Md5=__MAC1__&ua=__UA__&timestamp=__TS__&androididMd5=__ANDROIDID__&cid=850524544&os=0&requestId=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&traceId=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&advertiserId=3792996&ip=101.87.134.65&groupId=23518939&adid=174568048&callbackUrl=https%3a%2f%2fcm.bilibili.com%2fconv%2fapi%2fconversion%2fad%2fcb%2fv1%3ftrack_id%3dpbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&caid=__CAID__&model=__MODEL__"
+            ],
+            "cm_from_track_id": "",
+            "download_url_type": 1,
+            "enable_auto_callup": 0,
+            "enable_double_jump": false,
+            "enable_download_dialog": false,
+            "enable_h5_alert": false,
+            "enable_h5_pre_load": 0,
+            "enable_openapk_dialog": false,
+            "enable_store_direct_launch": 0,
+            "feedback_panel_style": 0,
+            "from_track_id": "all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+            "h5_pre_load_url": "",
+            "has_goods": 0,
+            "jump_target": 1,
+            "landingpage_download_style": 2,
+            "layout": "",
+            "macro_replace_priority": 1,
+            "ocpx_target_type": 5,
+            "open_whitelist": [
+              "openapp.jdmobile",
+              "pinduoduo",
+              "vipshop",
+              "pddopen",
+              "imeituan",
+              "tmall",
+              "taobao",
+              "tbopen",
+              "openjdlite"
+            ],
+            "preload_landingpage": 0,
+            "product_id": 0,
+            "report_time": 2000,
+            "sales_type": 11,
+            "show_urls": [
+              "https://wcp.taobao.com/adstrack/track.json?channel=2200803434281&taskId=942096489&app=31&recoverTag=a90b647004f548f88175f1fd3f68486c&action=1&imeiMd5=__IMEI__&idfa=__IDFA__&idfaMd5=__IDFAMD5__&oaid=__OAID__&oaidMd5=__OAIDMD5__&mac=__MAC__&mac1Md5=__MAC1__&ua=__UA__&timestamp=__TS__&androididMd5=__ANDROIDID__&cid=850524544&os=0&requestId=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&traceId=pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&advertiserId=3792996&ip=101.87.134.65&groupId=23518939&adid=174568048&callbackUrl=https%3a%2f%2fcm.bilibili.com%2fconv%2fapi%2fconversion%2fad%2fcb%2fv1%3ftrack_id%3dpbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI&caid=__CAID__&model=__MODEL__"
+            ],
+            "special_industry": false,
+            "special_industry_style": 0,
+            "special_industry_tips": "",
+            "store_callup_card": false,
+            "store_dplink_xiaomi": "",
+            "track_id": "pbaes.aPcpVZ65TbALdP1L8scBj7lDJti_afJ8w2q_UX-Sb3X7etUwWP1wcYQrE-Zl8oasoPSASbYCVdx0lEftVIMvlx6BQ-hPHOzVPTIlQ9L1jQI",
+            "up_mid": 0,
+            "use_ad_web_v2": true,
+            "user_cancel_jump_type": 0,
+            "user_cancel_jump_url": ""
+          },
+          "creative_style": 3,
+          "nature_ad": 1
+        },
+        "three_point_v2": [
+          {
+            "title": "添加至稍后再看",
+            "type": "watch_later",
+            "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/NyPAqcn0QF.png"
+          },
+          {
+            "title": "反馈",
+            "subtitle": "(选择后将优化首页此类内容)",
+            "reasons": [
+              {
+                "id": 1,
+                "name": "恐怖血腥",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 2,
+                "name": "色情低俗",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 3,
+                "name": "封面恶心",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 4,
+                "name": "标题党/封面党",
+                "toast": "将优化首页此类内容"
+              }
+            ],
+            "type": "feedback"
+          },
+          {
+            "title": "我不想看",
+            "subtitle": "(选择后将减少相似内容推荐)",
+            "reasons": [
+              {
+                "id": 4,
+                "name": "UP主:超能努努-",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 12,
+                "name": "此类内容过多",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 13,
+                "name": "推荐过",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 1,
+                "name": "这个内容",
+                "toast": "将减少相似内容推荐"
+              }
+            ],
+            "type": "dislike"
+          }
+        ],
+        "track_id": "all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "cover_left_text_1": "45.7万",
+        "cover_left_icon_1": 1,
+        "cover_left_1_content_description": "45.7万观看",
+        "cover_left_text_2": "65",
+        "cover_left_icon_2": 3,
+        "cover_left_2_content_description": "65弹幕",
+        "cover_right_text": "2:55",
+        "cover_right_content_description": "2分钟55秒",
+        "desc_button": {
+          "text": "超能努努-",
+          "uri": "bilibili://space/16464200",
+          "event": "nickname",
+          "type": 1
+        },
+        "desc": "超能努努-",
+        "can_play": 1,
+        "goto_icon": {
+          "icon_url": "https://i0.hdslb.com/bfs/activity-plat/static/20230227/0977767b2e79d8ad0a36a731068a83d7/077GOeHOfO.png",
+          "icon_night_url": "https://i0.hdslb.com/bfs/activity-plat/static/20230227/0977767b2e79d8ad0a36a731068a83d7/ldbCXtkoK2.png",
+          "icon_width": 16,
+          "icon_height": 16
+        }
+      },
+      {
+        "card_type": "small_cover_v2",
+        "card_goto": "av",
+        "goto": "av",
+        "param": "115936484921101",
+        "cover": "http://i2.hdslb.com/bfs/archive/419ea32e45a24be3b35eeec60297f63d3ddbb7cf.jpg",
+        "title": "带你走一遍沉浸式商K流程",
+        "uri": "bilibili://video/115936484921101?player_height=1080&player_rotate=0&player_width=1920&report_flow_data=%7B%22flow_card_type%22%3A%22av%22%2C%22flow_source%22%3A%22ann_dssm_u2i_28d%24ann_dssm_u2i%22%7D&trackid=all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "three_point": {
+          "dislike_reasons": [
+            {
+              "id": 4,
+              "name": "UP主:尤子缘",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 3,
+              "name": "频道:会所",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 12,
+              "name": "此类内容过多",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 13,
+              "name": "推荐过",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 1,
+              "name": "这个内容",
+              "toast": "将减少相似内容推荐"
+            }
+          ],
+          "feedbacks": [
+            {
+              "id": 1,
+              "name": "恐怖血腥",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 2,
+              "name": "色情低俗",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 3,
+              "name": "封面恶心",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 4,
+              "name": "标题党/封面党",
+              "toast": "将优化首页此类内容"
+            }
+          ],
+          "watch_later": 1
+        },
+        "args": {
+          "up_id": 50950313,
+          "up_name": "尤子缘",
+          "tid": 2814793,
+          "tname": "会所",
+          "aid": 115936484921101
+        },
+        "idx": 1770827886,
+        "three_point_v2": [
+          {
+            "title": "添加至稍后再看",
+            "type": "watch_later",
+            "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/NyPAqcn0QF.png"
+          },
+          {
+            "title": "反馈",
+            "subtitle": "(选择后将优化首页此类内容)",
+            "reasons": [
+              {
+                "id": 1,
+                "name": "恐怖血腥",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 2,
+                "name": "色情低俗",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 3,
+                "name": "封面恶心",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 4,
+                "name": "标题党/封面党",
+                "toast": "将优化首页此类内容"
+              }
+            ],
+            "type": "feedback"
+          },
+          {
+            "title": "我不想看",
+            "subtitle": "(选择后将减少相似内容推荐)",
+            "reasons": [
+              {
+                "id": 4,
+                "name": "UP主:尤子缘",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 3,
+                "name": "频道:会所",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 12,
+                "name": "此类内容过多",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 13,
+                "name": "推荐过",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 1,
+                "name": "这个内容",
+                "toast": "将减少相似内容推荐"
+              }
+            ],
+            "type": "dislike"
+          }
+        ],
+        "track_id": "all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "talk_back": "视频,带你走一遍沉浸式商K流程,51.5万观看,36弹幕,时长28分钟38秒,UP主尤子缘,",
+        "report_flow_data": "{\"flow_card_type\":\"av\",\"flow_source\":\"ann_dssm_u2i_28d$ann_dssm_u2i\"}",
+        "three_point_v": "v2",
+        "cover_left_text_1": "51.5万",
+        "cover_left_icon_1": 1,
+        "cover_left_1_content_description": "51.5万观看",
+        "cover_left_text_2": "36",
+        "cover_left_icon_2": 3,
+        "cover_left_2_content_description": "36弹幕",
+        "cover_right_text": "28:38",
+        "cover_right_content_description": "28分钟38秒",
+        "desc_button": {
+          "text": "尤子缘",
+          "uri": "bilibili://space/50950313",
+          "event": "nickname",
+          "type": 1
+        },
+        "official_icon": 16,
+        "goto_icon": {
+          "icon_url": "https://i0.hdslb.com/bfs/activity-plat/static/20230227/0977767b2e79d8ad0a36a731068a83d7/077GOeHOfO.png",
+          "icon_night_url": "https://i0.hdslb.com/bfs/activity-plat/static/20230227/0977767b2e79d8ad0a36a731068a83d7/ldbCXtkoK2.png",
+          "icon_width": 16,
+          "icon_height": 16
+        },
+        "cover_info_priority": 123
+      },
+      {
+        "card_type": "ogv_small_cover",
+        "card_goto": "bangumi",
+        "goto": "bangumi",
+        "param": "786723",
+        "cover": "https://i0.hdslb.com/bfs/bangumi/image/2f30228a983fc1f8a5c5aabc68b532fd32b2a81b.png",
+        "title": "J.K.罗琳首部成人小说改编短剧，讲述英国小镇的离奇故事",
+        "uri": "https://www.bilibili.com/bangumi/play/ep786723?goto=bangumi&report_flow_data=%7B%22flow_card_type%22%3A%22bangumi%22%2C%22flow_source%22%3A%22bangumi%22%2C%22unique_id%22%3A%22b05de98db5e54d0f8e69524d6b3d79f0%22%7D&trackid=all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "args": {
+          "up_id": 4856007,
+          "up_name": "迷影社",
+          "aid": 493397896
+        },
+        "idx": 1770827885,
+        "pos_rec_unique_id": "b05de98db5e54d0f8e69524d6b3d79f0",
+        "three_point_v2": [
+          {
+            "title": "反馈",
+            "subtitle": "(选择后将优化首页此类内容)",
+            "reasons": [
+              {
+                "id": 3,
+                "name": "封面恶心",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 4,
+                "name": "标题党/封面党",
+                "toast": "将优化首页此类内容"
+              }
+            ],
+            "type": "feedback"
+          },
+          {
+            "title": "我不想看",
+            "subtitle": "(选择后将减少相似内容推荐)",
+            "reasons": [
+              {
+                "id": 10,
+                "name": "看过了",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 1,
+                "name": "这个内容",
+                "toast": "将减少相似内容推荐"
+              }
+            ],
+            "type": "dislike"
+          }
+        ],
+        "track_id": "all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "talk_back": "番剧,J.K.罗琳首部成人小说改编短剧，讲述英国小镇的离奇故事,58.7万观看,2万追番,电视剧,UP主迷影社,偶发空缺,",
+        "material_id": 10000000000156270,
+        "dislike_report_data": "{\"unique_id\":\"b05de98db5e54d0f8e69524d6b3d79f0\",\"material_id\":10000000000156270}",
+        "report_flow_data": "{\"flow_card_type\":\"bangumi\",\"flow_source\":\"bangumi\",\"unique_id\":\"b05de98db5e54d0f8e69524d6b3d79f0\"}",
+        "three_point_v": "v2",
+        "extra_rpt_fields": {
+          "ogv_session_id": "3a2f4f5e-59ed-4aac-8040-3671a078f59c"
+        },
+        "cover_left_text_1": "58.7万",
+        "cover_left_icon_1": 1,
+        "cover_left_1_content_description": "58.7万观看",
+        "cover_left_text_2": "2万",
+        "cover_left_icon_2": 4,
+        "cover_left_2_content_description": "2万追番",
+        "cover_right_text": "电视剧",
+        "desc_button": {
+          "text": "偶发空缺",
+          "event": "card_click",
+          "type": 1
+        },
+        "ogv_creative_id": 10000000000156270,
+        "desc": "偶发空缺",
+        "cover_info_priority": 312
+      },
+      {
+        "card_type": "small_cover_v2",
+        "card_goto": "av",
+        "goto": "av",
+        "param": "115999265260996",
+        "cover": "http://i0.hdslb.com/bfs/archive/bf5abe7dcc8871c5095d6ed7151d45abd8a0267e.jpg",
+        "title": "不只是浅三分之一：阴道深度如何重塑我们对阴茎长度的理解",
+        "uri": "bilibili://video/115999265260996?cid=35766011381&player_height=1080&player_preload=%7B%22expire_time%22%3A1770831483%2C%22cid%22%3A35766011381%2C%22quality%22%3A16%2C%22file_info%22%3A%7B%2216%22%3A%7B%22infos%22%3A%5B%7B%22filesize%22%3A9130117%2C%22timelength%22%3A368733%7D%5D%7D%7D%2C%22video_codecid%22%3A7%2C%22video_project%22%3Atrue%2C%22url%22%3A%22http%3A%2F%2Fupos-sz-302ppio.bilivideo.com%2Fupgcxcode%2F81%2F13%2F35766011381%2F35766011381-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026oi%3D1700234817%5Cu0026uipk%3D5%5Cu0026platform%3Dandroid%5Cu0026os%3Dupos%5Cu0026og%3Dhw%5Cu0026deadline%3D1770835083%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026mid%3D7965443%5Cu0026nbs%3D1%5Cu0026gen%3Dplayurlv3%5Cu0026upsig%3D22156a9ab41529c3115750a8b553ba52%5Cu0026uparams%3De%2Coi%2Cuipk%2Cplatform%2Cos%2Cog%2Cdeadline%2Ctrid%2Cmid%2Cnbs%2Cgen%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D198480%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026orderid%3D0%2C3%22%2C%22accept_formats%22%3A%5B%7B%22quality%22%3A64%2C%22format%22%3A%22mp4720%22%2C%22description%22%3A%22%E9%AB%98%E6%B8%85%20720P%22%2C%22new_description%22%3A%22720P%20%E5%87%86%E9%AB%98%E6%B8%85%22%2C%22display_desc%22%3A%22720P%22%2C%22need_login%22%3Atrue%7D%2C%7B%22quality%22%3A16%2C%22format%22%3A%22mp4%22%2C%22description%22%3A%22%E6%B5%81%E7%95%85%20360P%22%2C%22new_description%22%3A%22360P%20%E6%B5%81%E7%95%85%22%2C%22display_desc%22%3A%22360P%22%7D%5D%2C%22backup_url%22%3A%5B%22http%3A%2F%2Fupos-sz-estghw.bilivideo.com%2Fupgcxcode%2F81%2F13%2F35766011381%2F35766011381-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026deadline%3D1770835083%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026mid%3D7965443%5Cu0026nbs%3D1%5Cu0026oi%3D1700234817%5Cu0026gen%3Dplayurlv3%5Cu0026os%3Destghw%5Cu0026og%3Dhw%5Cu0026uipk%3D5%5Cu0026platform%3Dandroid%5Cu0026upsig%3Df308030e69d45c1a87d3eb92b6d27218%5Cu0026uparams%3De%2Cdeadline%2Ctrid%2Cmid%2Cnbs%2Coi%2Cgen%2Cos%2Cog%2Cuipk%2Cplatform%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D198480%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026orderid%3D1%2C3%22%2C%22http%3A%2F%2Fupos-sz-mirror08c.bilivideo.com%2Fupgcxcode%2F81%2F13%2F35766011381%2F35766011381-1-16.mp4%3Fe%3Dig8euxZM2rNcNbRVhwdVhwdlhWdVhwdVhoNvNC8BqJIzNbfqXBvEuENvNC8aNEVEtEvE9IMvXBvE2ENvNCImNEVEIj0Y2J_aug859r1qXg8xNEVE5XREto8GuFGv2U7SuxI72X6fTr859IB_%5Cu0026uipk%3D5%5Cu0026deadline%3D1770835083%5Cu0026mid%3D7965443%5Cu0026gen%3Dplayurlv3%5Cu0026os%3D08cbv%5Cu0026og%3Dhw%5Cu0026nbs%3D1%5Cu0026platform%3Dandroid%5Cu0026oi%3D1700234817%5Cu0026trid%3Da133250bc6ee4bb6984492fe0bd8e7bU%5Cu0026upsig%3Dc4581b0b217c91658f8b4b39df7a9cca%5Cu0026uparams%3De%2Cuipk%2Cdeadline%2Cmid%2Cgen%2Cos%2Cog%2Cnbs%2Cplatform%2Coi%2Ctrid%5Cu0026bvc%3Dvod%5Cu0026nettype%3D0%5Cu0026bw%3D198480%5Cu0026dl%3D0%5Cu0026f%3DU_0_0%5Cu0026agrr%3D0%5Cu0026buvid%3D%5Cu0026build%3D7000000%5Cu0026orderid%3D2%2C3%22%5D%2C%22union_player%22%3A%7B%22biz_type%22%3A1%2C%22dimension%22%3A%7B%22width%22%3A1920%2C%22height%22%3A1080%7D%2C%22aid%22%3A115999265260996%7D%2C%22extra_info%22%3A%7B%7D%7D&player_rotate=0&player_width=1920&report_flow_data=%7B%22flow_card_type%22%3A%22av%22%2C%22flow_source%22%3A%22ann_dssm_u2i_28d%24ann_dssm_u2i%22%7D&trackid=all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "three_point": {
+          "dislike_reasons": [
+            {
+              "id": 4,
+              "name": "UP主:卢高峰医师",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 3,
+              "name": "频道:科普",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 12,
+              "name": "此类内容过多",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 13,
+              "name": "推荐过",
+              "toast": "将减少相似内容推荐"
+            },
+            {
+              "id": 1,
+              "name": "这个内容",
+              "toast": "将减少相似内容推荐"
+            }
+          ],
+          "feedbacks": [
+            {
+              "id": 1,
+              "name": "恐怖血腥",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 2,
+              "name": "色情低俗",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 3,
+              "name": "封面恶心",
+              "toast": "将优化首页此类内容"
+            },
+            {
+              "id": 4,
+              "name": "标题党/封面党",
+              "toast": "将优化首页此类内容"
+            }
+          ],
+          "watch_later": 1
+        },
+        "args": {
+          "up_id": 3546578478434839,
+          "up_name": "卢高峰医师",
+          "tid": 5417,
+          "tname": "科普",
+          "aid": 115999265260996
+        },
+        "player_args": {
+          "aid": 115999265260996,
+          "cid": 35766011381,
+          "type": "av",
+          "duration": 369
+        },
+        "idx": 1770827884,
+        "three_point_v2": [
+          {
+            "title": "添加至稍后再看",
+            "type": "watch_later",
+            "icon": "https://i0.hdslb.com/bfs/activity-plat/static/ce06d65bc0a8d8aa2a463747ce2a4752/NyPAqcn0QF.png"
+          },
+          {
+            "title": "反馈",
+            "subtitle": "(选择后将优化首页此类内容)",
+            "reasons": [
+              {
+                "id": 1,
+                "name": "恐怖血腥",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 2,
+                "name": "色情低俗",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 3,
+                "name": "封面恶心",
+                "toast": "将优化首页此类内容"
+              },
+              {
+                "id": 4,
+                "name": "标题党/封面党",
+                "toast": "将优化首页此类内容"
+              }
+            ],
+            "type": "feedback"
+          },
+          {
+            "title": "我不想看",
+            "subtitle": "(选择后将减少相似内容推荐)",
+            "reasons": [
+              {
+                "id": 4,
+                "name": "UP主:卢高峰医师",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 3,
+                "name": "频道:科普",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 12,
+                "name": "此类内容过多",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 13,
+                "name": "推荐过",
+                "toast": "将减少相似内容推荐"
+              },
+              {
+                "id": 1,
+                "name": "这个内容",
+                "toast": "将减少相似内容推荐"
+              }
+            ],
+            "type": "dislike"
+          }
+        ],
+        "track_id": "all_0.router-pegasus-2479124-zqd4j.1770827883473.647",
+        "talk_back": "视频,不只是浅三分之一：阴道深度如何重塑我们对阴茎长度的理解,198.3万观看,939弹幕,时长6分钟09秒,UP主卢高峰医师,",
+        "report_flow_data": "{\"flow_card_type\":\"av\",\"flow_source\":\"ann_dssm_u2i_28d$ann_dssm_u2i\"}",
+        "three_point_v": "v2",
+        "cover_left_text_1": "198.3万",
+        "cover_left_icon_1": 1,
+        "cover_left_1_content_description": "198.3万观看",
+        "cover_left_text_2": "939",
+        "cover_left_icon_2": 3,
+        "cover_left_2_content_description": "939弹幕",
+        "cover_right_text": "6:09",
+        "cover_right_content_description": "6分钟09秒",
+        "desc_button": {
+          "text": "卢高峰医师",
+          "uri": "bilibili://space/3546578478434839",
+          "event": "nickname",
+          "type": 1
+        },
+        "official_icon": 16,
+        "can_play": 1,
+        "goto_icon": {
+          "icon_url": "https://i0.hdslb.com/bfs/activity-plat/static/20230227/0977767b2e79d8ad0a36a731068a83d7/077GOeHOfO.png",
+          "icon_night_url": "https://i0.hdslb.com/bfs/activity-plat/static/20230227/0977767b2e79d8ad0a36a731068a83d7/ldbCXtkoK2.png",
+          "icon_width": 16,
+          "icon_height": 16
+        },
+        "cover_info_priority": 123
+      }
+    ]
+  }
+}

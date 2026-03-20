@@ -1,0 +1,407 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "item": [
+      {
+        "id": 116042483369885,
+        "bvid": "BV1QPFyztEAZ",
+        "cid": 35946171391,
+        "goto": "av",
+        "uri": "https://www.bilibili.com/video/BV1QPFyztEAZ",
+        "pic": "http://i1.hdslb.com/bfs/archive/6958459a7c8182e438f111cd06b11d9e6bb78e3f.jpg",
+        "pic_4_3": "http://i0.hdslb.com/bfs/archive/8eae1f70429cecd239e8f5b1fd7ce25716eeaa0a.jpg",
+        "title": "逆天假名媛！割韭菜新赛道？珠三角大小姐、土豪飞2000公里吃午饭，结果全是拼接造假！",
+        "duration": 1563,
+        "pubdate": 1770689100,
+        "owner": {
+          "mid": 16022714,
+          "name": "正经的老邪",
+          "face": "https://i2.hdslb.com/bfs/face/e2c6b5eefb0899775358c460e04fdaf5acf82dd8.jpg"
+        },
+        "stat": {
+          "view": 487893,
+          "like": 22091,
+          "danmaku": 3653,
+          "vt": 0
+        },
+        "av_feature": null,
+        "is_followed": 0,
+        "rcmd_reason": {
+          "content": "2万点赞",
+          "reason_type": 3
+        },
+        "show_info": 1,
+        "track_id": "web_pegasus_0.router-web-pegasus-2479516-f6fct.1770827392496.557",
+        "pos": 0,
+        "room_info": null,
+        "ogv_info": null,
+        "business_info": null,
+        "is_stock": 0,
+        "enable_vt": 0,
+        "vt_display": "",
+        "dislike_switch": 1,
+        "dislike_switch_pc": 1
+      },
+      {
+        "id": 116028055027892,
+        "bvid": "BV1nKFpzmEYL",
+        "cid": 35883909500,
+        "goto": "av",
+        "uri": "https://www.bilibili.com/video/BV1nKFpzmEYL",
+        "pic": "http://i0.hdslb.com/bfs/archive/a372c67ef8da107568ed20e33b4aba94a2f979a5.jpg",
+        "pic_4_3": "http://i0.hdslb.com/bfs/archive/27dcd20f282bc8cff3cab1d4e25a95be60509358.jpg",
+        "title": "非洲最干净最安全的国家卢旺达，真实情况到底什么样？人民生活又如何",
+        "duration": 830,
+        "pubdate": 1770544200,
+        "owner": {
+          "mid": 528461028,
+          "name": "小钟Johnny",
+          "face": "https://i0.hdslb.com/bfs/face/8b5dcb61618876d873d9ea0320e52d86616cca6a.jpg"
+        },
+        "stat": {
+          "view": 1800247,
+          "like": 61636,
+          "danmaku": 6561,
+          "vt": 0
+        },
+        "av_feature": null,
+        "is_followed": 0,
+        "rcmd_reason": {
+          "reason_type": 0
+        },
+        "show_info": 1,
+        "track_id": "web_pegasus_0.router-web-pegasus-2479516-f6fct.1770827392496.557",
+        "pos": 0,
+        "room_info": null,
+        "ogv_info": null,
+        "business_info": null,
+        "is_stock": 0,
+        "enable_vt": 0,
+        "vt_display": "",
+        "dislike_switch": 1,
+        "dislike_switch_pc": 1
+      },
+      {
+        "id": 116027014782873,
+        "bvid": "BV1XJFnzFEQE",
+        "cid": 35878011750,
+        "goto": "av",
+        "uri": "https://www.bilibili.com/video/BV1XJFnzFEQE",
+        "pic": "http://i1.hdslb.com/bfs/archive/d5bd7b3117fb7203ce5b64ef4c94508134d15e72.jpg",
+        "pic_4_3": "http://i0.hdslb.com/bfs/archive/5a39b6e97fb2557528a4f2f624d3792b6efcf0c0.jpg",
+        "title": "挑战全程只能使用哥伦比娅通关原神",
+        "duration": 1540,
+        "pubdate": 1770432027,
+        "owner": {
+          "mid": 351170066,
+          "name": "ulu秋名山",
+          "face": "https://i2.hdslb.com/bfs/face/32b6040b0f7f439d7753ac248ced80e0395cffd5.jpg"
+        },
+        "stat": {
+          "view": 615636,
+          "like": 36608,
+          "danmaku": 2794,
+          "vt": 0
+        },
+        "av_feature": null,
+        "is_followed": 0,
+        "rcmd_reason": {
+          "reason_type": 0
+        },
+        "show_info": 1,
+        "track_id": "web_pegasus_0.router-web-pegasus-2479516-f6fct.1770827392496.557",
+        "pos": 0,
+        "room_info": null,
+        "ogv_info": null,
+        "business_info": null,
+        "is_stock": 0,
+        "enable_vt": 0,
+        "vt_display": "",
+        "dislike_switch": 1,
+        "dislike_switch_pc": 1
+      },
+      {
+        "id": 116023256678595,
+        "bvid": "BV1gWFCzdEmq",
+        "cid": 35864446470,
+        "goto": "av",
+        "uri": "https://www.bilibili.com/video/BV1gWFCzdEmq",
+        "pic": "http://i1.hdslb.com/bfs/archive/dc89680bbf263cc07aa9a34a255ea59df241a43f.jpg",
+        "pic_4_3": "http://i0.hdslb.com/bfs/archive/676908433a8b6707e59fa0a18aebe6de1b131bd2.jpg",
+        "title": "爱泼斯坦案，揭露西方社会吃人的冰山一角！人类文明的希望在东方！",
+        "duration": 1448,
+        "pubdate": 1770374851,
+        "owner": {
+          "mid": 316627722,
+          "name": "世界见闻录",
+          "face": "https://i0.hdslb.com/bfs/face/418ca1ae96680bc7d681a842d730e2057955850f.jpg"
+        },
+        "stat": {
+          "view": 1524150,
+          "like": 85243,
+          "danmaku": 8243,
+          "vt": 0
+        },
+        "av_feature": null,
+        "is_followed": 0,
+        "rcmd_reason": {
+          "reason_type": 0
+        },
+        "show_info": 1,
+        "track_id": "web_pegasus_0.router-web-pegasus-2479516-f6fct.1770827392496.557",
+        "pos": 0,
+        "room_info": null,
+        "ogv_info": null,
+        "business_info": null,
+        "is_stock": 0,
+        "enable_vt": 0,
+        "vt_display": "",
+        "dislike_switch": 1,
+        "dislike_switch_pc": 1
+      },
+      {
+        "id": 116030269559195,
+        "bvid": "BV18jFxzqE7E",
+        "cid": 35895575469,
+        "goto": "av",
+        "uri": "https://www.bilibili.com/video/BV18jFxzqE7E",
+        "pic": "http://i2.hdslb.com/bfs/archive/175bbf291aa9d15ff01e1ee7113c9864a71faa0b.jpg",
+        "pic_4_3": "http://i0.hdslb.com/bfs/archive/982121a18cf93cbb795d77a9854aea2c23c3c07a.jpg",
+        "title": "羊村第五季（5）：顶级智斗篇",
+        "duration": 4829,
+        "pubdate": 1770519600,
+        "owner": {
+          "mid": 5970160,
+          "name": "小潮院长",
+          "face": "https://i1.hdslb.com/bfs/face/834eb0de8d2f470bf03e4ea92831b14f3824c863.jpg"
+        },
+        "stat": {
+          "view": 4596124,
+          "like": 364334,
+          "danmaku": 114546,
+          "vt": 0
+        },
+        "av_feature": null,
+        "is_followed": 0,
+        "rcmd_reason": {
+          "reason_type": 0
+        },
+        "show_info": 1,
+        "track_id": "web_pegasus_0.router-web-pegasus-2479516-f6fct.1770827392496.557",
+        "pos": 0,
+        "room_info": null,
+        "ogv_info": null,
+        "business_info": null,
+        "is_stock": 0,
+        "enable_vt": 0,
+        "vt_display": "",
+        "dislike_switch": 1,
+        "dislike_switch_pc": 1
+      },
+      {
+        "id": 116040486881248,
+        "bvid": "BV1JRcgzJEZW",
+        "cid": 35937780906,
+        "goto": "av",
+        "uri": "https://www.bilibili.com/video/BV1JRcgzJEZW",
+        "pic": "http://i1.hdslb.com/bfs/archive/ec568f6234d998c41db27a3fd1c16d7df8cd404a.jpg",
+        "pic_4_3": "http://i0.hdslb.com/bfs/archive/986e38e666a3782cb9e0d5e554aa6c35f540f9d3.jpg",
+        "title": "爆满！卖饮料都赚了1100，零下6度店里竟然都不需要开空调？",
+        "duration": 584,
+        "pubdate": 1770638227,
+        "owner": {
+          "mid": 44128829,
+          "name": "某天的游戏小屋",
+          "face": "https://i2.hdslb.com/bfs/face/b40ec805940bb2bd088af716f30412ad2bf5b468.jpg"
+        },
+        "stat": {
+          "view": 235126,
+          "like": 13949,
+          "danmaku": 868,
+          "vt": 0
+        },
+        "av_feature": null,
+        "is_followed": 0,
+        "rcmd_reason": {
+          "content": "1万点赞",
+          "reason_type": 3
+        },
+        "show_info": 1,
+        "track_id": "web_pegasus_0.router-web-pegasus-2479516-f6fct.1770827392496.557",
+        "pos": 0,
+        "room_info": null,
+        "ogv_info": null,
+        "business_info": null,
+        "is_stock": 0,
+        "enable_vt": 0,
+        "vt_display": "",
+        "dislike_switch": 1,
+        "dislike_switch_pc": 1
+      },
+      {
+        "id": 116016965358118,
+        "bvid": "BV18QFYzoENL",
+        "cid": 35835613108,
+        "goto": "av",
+        "uri": "https://www.bilibili.com/video/BV18QFYzoENL",
+        "pic": "http://i2.hdslb.com/bfs/archive/ee16b8019a28c7ccc1ce192509bb7d1d6b5769f8.jpg",
+        "pic_4_3": "http://i0.hdslb.com/bfs/archive/b7ab8f9d394fb62bc25d5821bb5e3af4a580a774.jpg",
+        "title": "我们做了一辆免费的全家福拍摄车。",
+        "duration": 555,
+        "pubdate": 1770282000,
+        "owner": {
+          "mid": 946974,
+          "name": "影视飓风",
+          "face": "https://i0.hdslb.com/bfs/face/c1733474892caa45952b2c09a89323157df7129a.jpg"
+        },
+        "stat": {
+          "view": 1700270,
+          "like": 101613,
+          "danmaku": 4218,
+          "vt": 0
+        },
+        "av_feature": null,
+        "is_followed": 0,
+        "rcmd_reason": {
+          "reason_type": 0
+        },
+        "show_info": 1,
+        "track_id": "web_pegasus_0.router-web-pegasus-2479516-f6fct.1770827392496.557",
+        "pos": 0,
+        "room_info": null,
+        "ogv_info": null,
+        "business_info": null,
+        "is_stock": 0,
+        "enable_vt": 0,
+        "vt_display": "",
+        "dislike_switch": 1,
+        "dislike_switch_pc": 1
+      },
+      {
+        "id": 116044463081213,
+        "bvid": "BV1WNFmzsEVr",
+        "cid": 35952856998,
+        "goto": "av",
+        "uri": "https://www.bilibili.com/video/BV1WNFmzsEVr",
+        "pic": "http://i0.hdslb.com/bfs/archive/4d102c11b919677893e05afd1a69e158389dc147.jpg",
+        "pic_4_3": "http://i0.hdslb.com/bfs/archive/81e37bdd6874b5bbd4e8c3d1957d32c9e68f4ec2.jpg",
+        "title": "阎王爷你先等等，这猫我要了！",
+        "duration": 307,
+        "pubdate": 1770714600,
+        "owner": {
+          "mid": 538142100,
+          "name": "圆圆的智子",
+          "face": "https://i0.hdslb.com/bfs/face/16d4089d378a421d33bb56f7067727be0a992d7c.jpg"
+        },
+        "stat": {
+          "view": 682266,
+          "like": 60925,
+          "danmaku": 4126,
+          "vt": 0
+        },
+        "av_feature": null,
+        "is_followed": 0,
+        "rcmd_reason": {
+          "reason_type": 0
+        },
+        "show_info": 1,
+        "track_id": "web_pegasus_0.router-web-pegasus-2479516-f6fct.1770827392496.557",
+        "pos": 0,
+        "room_info": null,
+        "ogv_info": null,
+        "business_info": null,
+        "is_stock": 0,
+        "enable_vt": 0,
+        "vt_display": "",
+        "dislike_switch": 1,
+        "dislike_switch_pc": 1
+      },
+      {
+        "id": 116032853251540,
+        "bvid": "BV1cVFfzUEVD",
+        "cid": 35902917935,
+        "goto": "av",
+        "uri": "https://www.bilibili.com/video/BV1cVFfzUEVD",
+        "pic": "http://i0.hdslb.com/bfs/archive/053ac61da326f98967e00446b11e94da07918f5d.jpg",
+        "pic_4_3": "http://i0.hdslb.com/bfs/archive/8d53222c89f8dac92f4933842f12368f9138b179.jpg",
+        "title": "航母的故事",
+        "duration": 3934,
+        "pubdate": 1770521733,
+        "owner": {
+          "mid": 347757653,
+          "name": "欣哥的超级补习班",
+          "face": "https://i2.hdslb.com/bfs/face/ccdb12df2d5031a3019fb3ba91eaee97d21558ac.jpg"
+        },
+        "stat": {
+          "view": 77703,
+          "like": 6453,
+          "danmaku": 1471,
+          "vt": 0
+        },
+        "av_feature": null,
+        "is_followed": 0,
+        "rcmd_reason": {
+          "reason_type": 0
+        },
+        "show_info": 1,
+        "track_id": "web_pegasus_0.router-web-pegasus-2479516-f6fct.1770827392496.557",
+        "pos": 0,
+        "room_info": null,
+        "ogv_info": null,
+        "business_info": null,
+        "is_stock": 0,
+        "enable_vt": 0,
+        "vt_display": "",
+        "dislike_switch": 1,
+        "dislike_switch_pc": 1
+      },
+      {
+        "id": 116028508012828,
+        "bvid": "BV1bSFHzbEYW",
+        "cid": 35886336009,
+        "goto": "av",
+        "uri": "https://www.bilibili.com/video/BV1bSFHzbEYW",
+        "pic": "http://i2.hdslb.com/bfs/archive/35d09aab610a92cd2a6bb0e7043d703a8880fbfb.jpg",
+        "pic_4_3": "http://i0.hdslb.com/bfs/archive/7202b3043807534804e600618c5c32b0abc7ad33.jpg",
+        "title": "今年19岁 我同时收到EDG 狼队 BLG LGD AG的职业直邀",
+        "duration": 231,
+        "pubdate": 1770454577,
+        "owner": {
+          "mid": 627676911,
+          "name": "悠一wakareno",
+          "face": "https://i0.hdslb.com/bfs/face/ad8c7aad6e599cb93344177e437768bcf28e081a.jpg"
+        },
+        "stat": {
+          "view": 2734640,
+          "like": 139994,
+          "danmaku": 1880,
+          "vt": 0
+        },
+        "av_feature": null,
+        "is_followed": 0,
+        "rcmd_reason": {
+          "reason_type": 0
+        },
+        "show_info": 1,
+        "track_id": "web_pegasus_0.router-web-pegasus-2479516-f6fct.1770827392496.557",
+        "pos": 0,
+        "room_info": null,
+        "ogv_info": null,
+        "business_info": null,
+        "is_stock": 0,
+        "enable_vt": 0,
+        "vt_display": "",
+        "dislike_switch": 1,
+        "dislike_switch_pc": 1
+      }
+    ],
+    "business_card": null,
+    "floor_info": null,
+    "user_feature": null,
+    "preload_expose_pct": 0.5,
+    "preload_floor_expose_pct": 0.5,
+    "mid": 7965443
+  }
+}
