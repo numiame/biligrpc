@@ -29,9 +29,9 @@ try:
     from bilibili.app.dynamic.v2 import dynamic_pb2, dynamic_pb2_grpc
     from bilibili.app.playurl.v1 import playurl_pb2, playurl_pb2_grpc
     PROTO_AVAILABLE = True
-except ImportError:
+except ImportError as e:
     PROTO_AVAILABLE = False
-    print("[WARN] Proto stubs not found. Run compile_proto.py first.")
+    print(f"[WARN] Proto stubs not found. Run compile_proto.py first. Error: {e}")
 
 
 # ─── Constants ───────────────────────────────────────────────────────────
@@ -100,7 +100,7 @@ class BiliGRPCClient:
             self._channel = grpc.secure_channel(GRPC_HOST, creds, options=options)
         return self._channel
 
-    def build_metadata(self, access_key: str = "", mid: int = 0) -> list:
+    def build_metadata(self, access_key: str = "", mid: int = 0, cookie: str = "") -> list:
         """Build the full gRPC metadata headers."""
         if not PROTO_AVAILABLE:
             raise RuntimeError("Proto stubs not compiled. Run compile_proto.py first.")
@@ -121,6 +121,9 @@ class BiliGRPCClient:
 
         if access_key:
             md.append(("authorization", f"identify_v1 {access_key}"))
+
+        if cookie:
+            md.append(("cookie", cookie))
 
         md.append(("buvid", self._buvid))
 
@@ -183,39 +186,37 @@ class BiliGRPCClient:
         return md
 
     # ─── Dynamic Feed ───────────────────────────────────────────────
-    def dyn_video(self, access_key: str, mid: int = 0,
-                  offset: str = "", page: int = 1) -> dict:
+    def dyn_video(self, access_key: str = "", mid: int = 0, offset: str = "", page: int = 1, cookie: str = ""):
         """Fetch video dynamic feed via DynVideo RPC."""
         stub = dynamic_pb2_grpc.DynamicStub(self.channel)
+        metadata = self.build_metadata(access_key, mid, cookie=cookie)
         req = dynamic_pb2.DynVideoReq(
-            offset=offset,
+            update_baseline=offset,
             page=page,
             refresh_type=dynamic_pb2.Refresh.Value("refresh_history") if offset else dynamic_pb2.Refresh.Value("refresh_new"),
             local_time=8,
         )
-        metadata = self.build_metadata(access_key, mid)
         try:
             resp = stub.DynVideo(req, metadata=metadata, timeout=10)
             return self._parse_dyn_video_reply(resp)
         except grpc.RpcError as e:
-            return {"error": str(e), "code": e.code().name}
+            return {"error": str(e), "code": e.code().name if hasattr(e.code(), "name") else str(e)}
 
-    def dyn_all(self, access_key: str, mid: int = 0,
-                offset: str = "", page: int = 1) -> dict:
+    def dyn_all(self, access_key: str = "", mid: int = 0, offset: str = "", page: int = 1, cookie: str = ""):
         """Fetch all dynamic feed via DynAll RPC."""
         stub = dynamic_pb2_grpc.DynamicStub(self.channel)
+        metadata = self.build_metadata(access_key, mid, cookie=cookie)
         req = dynamic_pb2.DynAllReq(
             offset=offset,
             page=page,
             refresh_type=dynamic_pb2.Refresh.Value("refresh_history") if offset else dynamic_pb2.Refresh.Value("refresh_new"),
             local_time=8,
         )
-        metadata = self.build_metadata(access_key, mid)
         try:
             resp = stub.DynAll(req, metadata=metadata, timeout=10)
             return self._parse_dyn_all_reply(resp)
         except grpc.RpcError as e:
-            return {"error": str(e), "code": e.code().name}
+            return {"error": str(e), "code": e.code().name if hasattr(e.code(), "name") else str(e)}
 
     def _parse_dyn_video_reply(self, resp) -> dict:
         """Parse DynVideoReply into JSON-friendly dict."""
@@ -339,7 +340,7 @@ class BiliGRPCClient:
             stub.DynThumb(req, metadata=metadata, timeout=10)
             return {"success": True}
         except grpc.RpcError as e:
-            return {"error": str(e), "code": e.code().name}
+            return {"error": str(e), "code": e.code().name if hasattr(e.code(), "name") else str(e)}
 
     # ─── Play URL ───────────────────────────────────────────────────
     def play_view(self, access_key: str, mid: int,
@@ -363,7 +364,7 @@ class BiliGRPCClient:
             resp = stub.PlayView(req, metadata=metadata, timeout=10)
             return self._parse_play_view_reply(resp)
         except grpc.RpcError as e:
-            return {"error": str(e), "code": e.code().name}
+            return {"error": str(e), "code": e.code().name if hasattr(e.code(), "name") else str(e)}
 
     def _parse_play_view_reply(self, resp) -> dict:
         """Parse PlayViewReply into JSON-friendly dict."""

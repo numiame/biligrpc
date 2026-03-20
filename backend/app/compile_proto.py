@@ -22,6 +22,8 @@ PROTO_FILES = [
     "bilibili/metadata/parabox/parabox.proto",
     "bilibili/app/archive/middleware/v1/preload.proto",
     "bilibili/dagw/component/avatar/v1/avatar.proto",
+    "bilibili/dagw/component/avatar/v1/plugin.proto",
+    "bilibili/dagw/component/avatar/common/common.proto",
     "bilibili/pagination/pagination.proto",
 ]
 

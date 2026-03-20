@@ -27,15 +27,30 @@ export function VideoCard({ item }: { item: VideoItem }) {
     const bvid = item.bvid || '';
     const aid = item.aid || 0;
 
+    const [currentTime, setCurrentTime] = useState(0);
+    const [duration, setDuration] = useState(0);
+
     const handleTimeUpdate = () => {
         if (videoRef.current) {
-            const currentProgress = (videoRef.current.currentTime / videoRef.current.duration) * 100;
+            const current = videoRef.current.currentTime;
+            const total = videoRef.current.duration;
+            const currentProgress = (current / total) * 100;
             setProgress(currentProgress);
+            setCurrentTime(current);
+            setDuration(total || 0);
+
             // Sync audio
             if (audioRef.current && Math.abs(audioRef.current.currentTime - videoRef.current.currentTime) > 0.3) {
                 audioRef.current.currentTime = videoRef.current.currentTime;
             }
         }
+    };
+
+    const formatTime = (seconds: number) => {
+        if (!seconds || isNaN(seconds)) return "00:00";
+        const m = Math.floor(seconds / 60);
+        const s = Math.floor(seconds % 60);
+        return `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
     };
 
     const handleVideoError = () => {
@@ -86,20 +101,52 @@ export function VideoCard({ item }: { item: VideoItem }) {
                         return;
                     }
 
-                    // Find best video stream
+                    // Find best video stream based on settings
                     const streams = playRes.streams || [];
-                    const bestStream = streams.find((s: any) => s.dash_video) || streams[0];
+                    const { defaultQuality, preferredCodec } = useSettingsStore.getState();
+
+                    const qualityMap: Record<string, number> = {
+                        'auto': 116, '4k': 120, '1080p': 80, '720p': 64, '480p': 32, '360p': 16
+                    };
+                    const codecMap: Record<string, number> = {
+                        'avc': 7, 'hevc': 12, 'av1': 13
+                    };
+
+                    const targetQuality = qualityMap[defaultQuality] || 116;
+                    const targetCodec = codecMap[preferredCodec] || 7;
+
+                    // Sort streams by quality desc
+                    streams.sort((a: any, b: any) => (b.quality || 0) - (a.quality || 0));
+
+                    let bestStream = streams.find((s: any) =>
+                        s.dash_video &&
+                        (defaultQuality === 'auto' || s.quality <= targetQuality) &&
+                        s.dash_video.codecid === targetCodec
+                    );
+
+                    // Fallback: try same quality, any codec
+                    if (!bestStream) {
+                        bestStream = streams.find((s: any) =>
+                            s.dash_video &&
+                            (defaultQuality === 'auto' || s.quality <= targetQuality)
+                        );
+                    }
+
+                    // Fallback: try any stream
+                    if (!bestStream) {
+                        bestStream = streams.find((s: any) => s.dash_video) || streams[0];
+                    }
 
                     if (bestStream?.dash_video) {
                         const streamUrl = bestStream.dash_video.base_url;
                         const quality = bestStream.quality || 0;
-                        const qualityMap: Record<number, string> = {
+                        const displayQualityMap: Record<number, string> = {
                             120: '4K', 116: '1080P60', 112: '1080P+',
                             80: '1080P', 74: '720P60', 64: '720P',
                             32: '480P', 16: '360P',
                         };
                         const codec = bestStream.dash_video.codecid;
-                        const codecMap: Record<number, string> = {
+                        const displayCodecMap: Record<number, string> = {
                             7: 'H.264', 12: 'H.265', 13: 'AV1',
                         };
 
@@ -109,8 +156,8 @@ export function VideoCard({ item }: { item: VideoItem }) {
                                 loadingTimeoutRef.current = null;
                             }
                             setVideoUrl(getStreamUrl(streamUrl));
-                            setCurrentResolution(qualityMap[quality] || `${quality}P`);
-                            setCurrentCodec(codecMap[codec] || '');
+                            setCurrentResolution(displayQualityMap[quality] || `${quality}P`);
+                            setCurrentCodec(displayCodecMap[codec] || `Codec ${codec}`);
 
                             setLoadingTimeout(false);
 
@@ -301,10 +348,11 @@ export function VideoCard({ item }: { item: VideoItem }) {
                     )}
 
                     {/* Resolution + Codec */}
-                    <div className="absolute top-4 right-4 z-20 bg-black/60 backdrop-blur-md px-3 py-1.5 rounded-lg text-white text-xs font-medium border border-white/10">
-                        <div className="flex flex-col items-end gap-0.5">
-                            <div className="text-white">{currentResolution}</div>
-                            {currentCodec && <div className="text-zinc-300 text-[10px]">{currentCodec}</div>}
+                    {/* Resolution + Codec */}
+                    <div className="absolute top-14 left-4 z-20 bg-black/20 backdrop-blur-sm px-2 py-1 rounded-lg text-white text-xs font-medium border border-white/5">
+                        <div className="flex flex-col items-start gap-0.5">
+                            <div className="text-white/90">{currentResolution}</div>
+                            {currentCodec && <div className="text-white/70 text-[10px]">{currentCodec}</div>}
                         </div>
                     </div>
 
@@ -328,6 +376,10 @@ export function VideoCard({ item }: { item: VideoItem }) {
                             className="h-full bg-gradient-to-r from-pink-500 to-blue-500 transition-all duration-100 ease-linear"
                             style={{ width: `${progress}%` }}
                         />
+                        {/* Time Display */}
+                        <div className="absolute left-2 bottom-4 text-white text-xs font-medium drop-shadow-md bg-black/30 px-2 py-0.5 rounded backdrop-blur-sm pointer-events-none">
+                            {formatTime(currentTime)} / {formatTime(duration)}
+                        </div>
                     </div>
                 </div>
             ) : (
